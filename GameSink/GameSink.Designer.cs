@@ -1,0 +1,144 @@
+﻿namespace au.Applications.GameSink.UI {
+  partial class GameSink {
+    /// <summary>
+    /// Required designer variable.
+    /// </summary>
+    private System.ComponentModel.IContainer components = null;
+
+    /// <summary>
+    /// Clean up any resources being used.
+    /// </summary>
+    /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+    protected override void Dispose(bool disposing) {
+      if(disposing && (components != null)) {
+        components.Dispose();
+      }
+      base.Dispose(disposing);
+    }
+
+    #region Windows Form Designer generated code
+
+    /// <summary>
+    /// Required method for Designer support - do not modify
+    /// the contents of this method with the code editor.
+    /// </summary>
+    private void InitializeComponent() {
+      this.components = new System.ComponentModel.Container();
+      System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(GameSink));
+      this._lvGames = new System.Windows.Forms.ListView();
+      this._colName = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+      this._colActive = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+      this._colBackup = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+      this._ilGameIcons = new System.Windows.Forms.ImageList(this.components);
+      this._btnBackup = new System.Windows.Forms.Button();
+      this._btnRestore = new System.Windows.Forms.Button();
+      this._btnExit = new System.Windows.Forms.Button();
+      this._btnConfigure = new System.Windows.Forms.Button();
+      this._btnAbout = new System.Windows.Forms.Button();
+      this.SuspendLayout();
+      // 
+      // _lvGames
+      // 
+      resources.ApplyResources(this._lvGames, "_lvGames");
+      this._lvGames.CheckBoxes = true;
+      this._lvGames.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
+            this._colName,
+            this._colActive,
+            this._colBackup});
+      this._lvGames.MultiSelect = false;
+      this._lvGames.Name = "_lvGames";
+      this._lvGames.SmallImageList = this._ilGameIcons;
+      this._lvGames.UseCompatibleStateImageBehavior = false;
+      this._lvGames.View = System.Windows.Forms.View.Details;
+      this._lvGames.ItemCheck += new System.Windows.Forms.ItemCheckEventHandler(this._lvGames_ItemCheck);
+      this._lvGames.ItemChecked += new System.Windows.Forms.ItemCheckedEventHandler(this._lvGames_ItemChecked);
+      // 
+      // _colName
+      // 
+      resources.ApplyResources(this._colName, "_colName");
+      // 
+      // _colActive
+      // 
+      resources.ApplyResources(this._colActive, "_colActive");
+      // 
+      // _colBackup
+      // 
+      resources.ApplyResources(this._colBackup, "_colBackup");
+      // 
+      // _ilGameIcons
+      // 
+      this._ilGameIcons.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("_ilGameIcons.ImageStream")));
+      this._ilGameIcons.TransparentColor = System.Drawing.Color.Transparent;
+      this._ilGameIcons.Images.SetKeyName(0, "cloud.png");
+      // 
+      // _btnBackup
+      // 
+      resources.ApplyResources(this._btnBackup, "_btnBackup");
+      this._btnBackup.Name = "_btnBackup";
+      this._btnBackup.UseVisualStyleBackColor = true;
+      this._btnBackup.Click += new System.EventHandler(this._btnBackup_Click);
+      // 
+      // _btnRestore
+      // 
+      resources.ApplyResources(this._btnRestore, "_btnRestore");
+      this._btnRestore.Name = "_btnRestore";
+      this._btnRestore.UseVisualStyleBackColor = true;
+      this._btnRestore.Click += new System.EventHandler(this._btnRestore_Click);
+      // 
+      // _btnExit
+      // 
+      resources.ApplyResources(this._btnExit, "_btnExit");
+      this._btnExit.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+      this._btnExit.Name = "_btnExit";
+      this._btnExit.UseVisualStyleBackColor = true;
+      this._btnExit.Click += new System.EventHandler(this._btnExit_Click);
+      // 
+      // _btnConfigure
+      // 
+      resources.ApplyResources(this._btnConfigure, "_btnConfigure");
+      this._btnConfigure.Name = "_btnConfigure";
+      this._btnConfigure.UseVisualStyleBackColor = true;
+      this._btnConfigure.Click += new System.EventHandler(this._btnConfigure_Click);
+      // 
+      // _btnAbout
+      // 
+      resources.ApplyResources(this._btnAbout, "_btnAbout");
+      this._btnAbout.Name = "_btnAbout";
+      this._btnAbout.UseVisualStyleBackColor = true;
+      this._btnAbout.Click += new System.EventHandler(this._btnAbout_Click);
+      // 
+      // GameSink
+      // 
+      resources.ApplyResources(this, "$this");
+      this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+      this.CancelButton = this._btnExit;
+      this.Controls.Add(this._btnAbout);
+      this.Controls.Add(this._btnConfigure);
+      this.Controls.Add(this._btnExit);
+      this.Controls.Add(this._btnRestore);
+      this.Controls.Add(this._btnBackup);
+      this.Controls.Add(this._lvGames);
+      this.Name = "GameSink";
+      this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.GameSink_FormClosing);
+      this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.GameSink_FormClosed);
+      this.Shown += new System.EventHandler(this.GameSink_Shown);
+      this.Move += new System.EventHandler(this.GameSink_Move);
+      this.Resize += new System.EventHandler(this.GameSink_Resize);
+      this.ResumeLayout(false);
+
+    }
+
+    #endregion
+
+    private System.Windows.Forms.ListView _lvGames;
+    private System.Windows.Forms.ColumnHeader _colName;
+    private System.Windows.Forms.Button _btnBackup;
+    private System.Windows.Forms.Button _btnRestore;
+    private System.Windows.Forms.Button _btnExit;
+    private System.Windows.Forms.Button _btnConfigure;
+    private System.Windows.Forms.Button _btnAbout;
+    private System.Windows.Forms.ColumnHeader _colActive;
+    private System.Windows.Forms.ColumnHeader _colBackup;
+    private System.Windows.Forms.ImageList _ilGameIcons;
+  }
+}

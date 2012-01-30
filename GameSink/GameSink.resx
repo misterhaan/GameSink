@@ -1,0 +1,375 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="_lvGames.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="_colName.Text" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="_colName.Width" type="System.Int32, mscorlib">
+    <value>233</value>
+  </data>
+  <data name="_colActive.Text" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="_colActive.Width" type="System.Int32, mscorlib">
+    <value>134</value>
+  </data>
+  <data name="_colBackup.Text" xml:space="preserve">
+    <value>Backup</value>
+  </data>
+  <data name="_colBackup.Width" type="System.Int32, mscorlib">
+    <value>134</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="_lvGames.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 12</value>
+  </data>
+  <data name="_lvGames.Size" type="System.Drawing.Size, System.Drawing">
+    <value>530, 301</value>
+  </data>
+  <metadata name="_ilGameIcons.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="_ilGameIcons.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAADS
+        AwAAAk1TRnQBSQFMAwEBAAEYAQABGAEAARABAAEQAQAE/wEhAQAI/wFCAU0BNgcAATYDAAEoAwABQAMA
+        ARADAAEBAQABIAYAARD/ABoAAQEDAAEBAwIBAwMCBAMEBAEFAwQBBQMEAQUDBAEFAwQBBQMDAQQDAgED
+        AwIBAwMAAQEDAAEBwAADAQECAwQBBgMHAQkDCgENAwsBDwMOARMDDwEUAw8BFAMPARQDDwEUAw8BFAMO
+        ARMDCwEPAwoBDQMHAQkDBAEFwAADBgEIAw4BEwMUARsDGAEhAxsBJgMcASgDHQEqAx0BKgMdASoDHQEq
+        Ax0BKgMcASgDGwEmAxcBIAMTARoDDAEQwAADCwEPAx0BKQM7AWUDRgGBA0oBkgNPAaoDUAGyA1ABsgNQ
+        AbIDUAGyA1ABsgNPAaoDSgGSA0YBgAM6AWMDHgErwAADFQEdA00BnwNUAbIDYQGyA2cBsgNrAbIDbwGy
+        A28BsgNvAbIDbwGyA28BsgNrAbIDZwGyA1kBsgNQAbIDTQGdwAADDgETA0wBlgNhAbIDbwGyA28BsgNv
+        AbIDbwGyA28BsgNvAbIDbwGyA28BsgNvAbIDbwGyA2QBsgNNAZ8DGgElwAADCwEPA1ABsgNvAbIDbwGy
+        A28BsgNvAbIDbgGyA28BsgNvAbIDbgGyA28BsgNvAbIDbwGyA28BsgNQAbIDCQEMwAADBwEKA00BngNg
+        AbIDbwGyA28BsgNvAbIDZwGyA28BsgNvAbIDZwGyA28BsgNvAbIDbwGyA2ABsgNNAZ0DBQEHwAADBAEG
+        AyIBMgNQAbIDbwGyA28BsgNvAbIDZwGyA2IBsgNiAbIDZwGyA28BsgNrAbIDUAGyA00BngMcASgDAQEC
+        wAADAgEDAwsBDwNQAbIDawGyA28BsgNvAbIDbwGyA28BsgNvAbIDbwGyA28BsgNvAbIDUAGyAwsBDwMD
+        AQQDAAEBwwABAQMFAQcDQgF0A1kBsgNrAbIDawGyA1wBsgNnAbIDbwGyA28BsgNvAbIDZwGyA00BnQMH
+        AQoDAQECyAADAQECAw0BEQNBAXIDUAGyA1ABsgNJAYoDUgGyA2cBsgNvAbIDZwGyA1IBsgMzAVMDAwEE
+        AwABAc8ABAEEAgEDAwQEBQEHAzMBUwNNAZ0DUAGyA00BnAMzAVIDAwEEAwABAeMABAEEAgQDAQQDAgED
+        AwABAf8A0QABQgFNAT4HAAE+AwABKAMAAUADAAEQAwABAQEAAQEFAAGAFwAD/wEAAv8GAAGAUAABAQYA
+        AYABAQYAAcABAwYAAfwBDwYAAv8GAAs=
+</value>
+  </data>
+  <data name="_lvGames.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;_lvGames.Name" xml:space="preserve">
+    <value>_lvGames</value>
+  </data>
+  <data name="&gt;&gt;_lvGames.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_lvGames.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_lvGames.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="_btnBackup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="_btnBackup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>548, 12</value>
+  </data>
+  <data name="_btnBackup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="_btnBackup.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="_btnBackup.Text" xml:space="preserve">
+    <value>&amp;Backup</value>
+  </data>
+  <data name="&gt;&gt;_btnBackup.Name" xml:space="preserve">
+    <value>_btnBackup</value>
+  </data>
+  <data name="&gt;&gt;_btnBackup.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_btnBackup.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_btnBackup.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="_btnRestore.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="_btnRestore.Location" type="System.Drawing.Point, System.Drawing">
+    <value>548, 41</value>
+  </data>
+  <data name="_btnRestore.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="_btnRestore.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="_btnRestore.Text" xml:space="preserve">
+    <value>&amp;Restore</value>
+  </data>
+  <data name="&gt;&gt;_btnRestore.Name" xml:space="preserve">
+    <value>_btnRestore</value>
+  </data>
+  <data name="&gt;&gt;_btnRestore.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_btnRestore.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_btnRestore.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="_btnExit.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="_btnExit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>548, 290</value>
+  </data>
+  <data name="_btnExit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="_btnExit.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="_btnExit.Text" xml:space="preserve">
+    <value>E&amp;xit</value>
+  </data>
+  <data name="&gt;&gt;_btnExit.Name" xml:space="preserve">
+    <value>_btnExit</value>
+  </data>
+  <data name="&gt;&gt;_btnExit.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_btnExit.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_btnExit.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="_btnConfigure.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="_btnConfigure.Location" type="System.Drawing.Point, System.Drawing">
+    <value>548, 232</value>
+  </data>
+  <data name="_btnConfigure.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="_btnConfigure.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="_btnConfigure.Text" xml:space="preserve">
+    <value>&amp;Configure...</value>
+  </data>
+  <data name="&gt;&gt;_btnConfigure.Name" xml:space="preserve">
+    <value>_btnConfigure</value>
+  </data>
+  <data name="&gt;&gt;_btnConfigure.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_btnConfigure.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_btnConfigure.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="_btnAbout.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="_btnAbout.Location" type="System.Drawing.Point, System.Drawing">
+    <value>548, 261</value>
+  </data>
+  <data name="_btnAbout.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="_btnAbout.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="_btnAbout.Text" xml:space="preserve">
+    <value>&amp;About...</value>
+  </data>
+  <data name="&gt;&gt;_btnAbout.Name" xml:space="preserve">
+    <value>_btnAbout</value>
+  </data>
+  <data name="&gt;&gt;_btnAbout.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_btnAbout.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_btnAbout.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>669, 325</value>
+  </data>
+  <data name="$this.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>300, 234</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>Manual</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>GameSink</value>
+  </data>
+  <data name="&gt;&gt;_colName.Name" xml:space="preserve">
+    <value>_colName</value>
+  </data>
+  <data name="&gt;&gt;_colName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_colActive.Name" xml:space="preserve">
+    <value>_colActive</value>
+  </data>
+  <data name="&gt;&gt;_colActive.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_colBackup.Name" xml:space="preserve">
+    <value>_colBackup</value>
+  </data>
+  <data name="&gt;&gt;_colBackup.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_ilGameIcons.Name" xml:space="preserve">
+    <value>_ilGameIcons</value>
+  </data>
+  <data name="&gt;&gt;_ilGameIcons.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ImageList, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>GameSink</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>
