@@ -23,98 +23,106 @@
     /// </summary>
     private void InitializeComponent() {
       System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AboutGameSink));
-      this.tableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
-      this.logoPictureBox = new System.Windows.Forms.PictureBox();
-      this.labelProductName = new System.Windows.Forms.Label();
-      this.labelVersion = new System.Windows.Forms.Label();
-      this.labelCopyright = new System.Windows.Forms.Label();
-      this.labelCompanyName = new System.Windows.Forms.Label();
-      this.textBoxDescription = new System.Windows.Forms.TextBox();
-      this.okButton = new System.Windows.Forms.Button();
-      this.tableLayoutPanel.SuspendLayout();
-      ((System.ComponentModel.ISupportInitialize)(this.logoPictureBox)).BeginInit();
+      this._pnlHeader = new System.Windows.Forms.Panel();
+      this._lblVersion = new System.Windows.Forms.Label();
+      this._lblTitle = new System.Windows.Forms.Label();
+      this._picIcon = new System.Windows.Forms.PictureBox();
+      this._txtDescription = new System.Windows.Forms.TextBox();
+      this._txtCopyright = new System.Windows.Forms.TextBox();
+      this._lnkURL = new System.Windows.Forms.LinkLabel();
+      this._btnOK = new System.Windows.Forms.Button();
+      this._pnlHeader.SuspendLayout();
+      ((System.ComponentModel.ISupportInitialize)(this._picIcon)).BeginInit();
       this.SuspendLayout();
       // 
-      // tableLayoutPanel
+      // _pnlHeader
       // 
-      resources.ApplyResources(this.tableLayoutPanel, "tableLayoutPanel");
-      this.tableLayoutPanel.Controls.Add(this.logoPictureBox, 0, 0);
-      this.tableLayoutPanel.Controls.Add(this.labelProductName, 1, 0);
-      this.tableLayoutPanel.Controls.Add(this.labelVersion, 1, 1);
-      this.tableLayoutPanel.Controls.Add(this.labelCopyright, 1, 2);
-      this.tableLayoutPanel.Controls.Add(this.labelCompanyName, 1, 3);
-      this.tableLayoutPanel.Controls.Add(this.textBoxDescription, 1, 4);
-      this.tableLayoutPanel.Controls.Add(this.okButton, 1, 5);
-      this.tableLayoutPanel.Name = "tableLayoutPanel";
+      this._pnlHeader.BackColor = System.Drawing.SystemColors.Window;
+      this._pnlHeader.Controls.Add(this._lblVersion);
+      this._pnlHeader.Controls.Add(this._lblTitle);
+      this._pnlHeader.Controls.Add(this._picIcon);
+      resources.ApplyResources(this._pnlHeader, "_pnlHeader");
+      this._pnlHeader.Name = "_pnlHeader";
       // 
-      // logoPictureBox
+      // _lblVersion
       // 
-      resources.ApplyResources(this.logoPictureBox, "logoPictureBox");
-      this.logoPictureBox.Name = "logoPictureBox";
-      this.tableLayoutPanel.SetRowSpan(this.logoPictureBox, 6);
-      this.logoPictureBox.TabStop = false;
+      resources.ApplyResources(this._lblVersion, "_lblVersion");
+      this._lblVersion.Name = "_lblVersion";
       // 
-      // labelProductName
+      // _lblTitle
       // 
-      resources.ApplyResources(this.labelProductName, "labelProductName");
-      this.labelProductName.Name = "labelProductName";
+      resources.ApplyResources(this._lblTitle, "_lblTitle");
+      this._lblTitle.Name = "_lblTitle";
       // 
-      // labelVersion
+      // _picIcon
       // 
-      resources.ApplyResources(this.labelVersion, "labelVersion");
-      this.labelVersion.Name = "labelVersion";
+      resources.ApplyResources(this._picIcon, "_picIcon");
+      this._picIcon.Name = "_picIcon";
+      this._picIcon.TabStop = false;
       // 
-      // labelCopyright
+      // _txtDescription
       // 
-      resources.ApplyResources(this.labelCopyright, "labelCopyright");
-      this.labelCopyright.Name = "labelCopyright";
+      resources.ApplyResources(this._txtDescription, "_txtDescription");
+      this._txtDescription.BorderStyle = System.Windows.Forms.BorderStyle.None;
+      this._txtDescription.Name = "_txtDescription";
+      this._txtDescription.ReadOnly = true;
+      this._txtDescription.TabStop = false;
       // 
-      // labelCompanyName
+      // _txtCopyright
       // 
-      resources.ApplyResources(this.labelCompanyName, "labelCompanyName");
-      this.labelCompanyName.Name = "labelCompanyName";
+      this._txtCopyright.BorderStyle = System.Windows.Forms.BorderStyle.None;
+      resources.ApplyResources(this._txtCopyright, "_txtCopyright");
+      this._txtCopyright.Name = "_txtCopyright";
+      this._txtCopyright.ReadOnly = true;
+      this._txtCopyright.TabStop = false;
       // 
-      // textBoxDescription
+      // _lnkURL
       // 
-      resources.ApplyResources(this.textBoxDescription, "textBoxDescription");
-      this.textBoxDescription.Name = "textBoxDescription";
-      this.textBoxDescription.ReadOnly = true;
-      this.textBoxDescription.TabStop = false;
+      resources.ApplyResources(this._lnkURL, "_lnkURL");
+      this._lnkURL.Name = "_lnkURL";
+      this._lnkURL.TabStop = true;
+      this._lnkURL.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this._lnkURL_LinkClicked);
       // 
-      // okButton
+      // _btnOK
       // 
-      resources.ApplyResources(this.okButton, "okButton");
-      this.okButton.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-      this.okButton.Name = "okButton";
+      this._btnOK.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+      resources.ApplyResources(this._btnOK, "_btnOK");
+      this._btnOK.Name = "_btnOK";
+      this._btnOK.UseVisualStyleBackColor = true;
       // 
       // AboutGameSink
       // 
-      this.AcceptButton = this.okButton;
       resources.ApplyResources(this, "$this");
       this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-      this.Controls.Add(this.tableLayoutPanel);
+      this.Controls.Add(this._btnOK);
+      this.Controls.Add(this._lnkURL);
+      this.Controls.Add(this._txtCopyright);
+      this.Controls.Add(this._txtDescription);
+      this.Controls.Add(this._pnlHeader);
       this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
       this.MaximizeBox = false;
       this.MinimizeBox = false;
       this.Name = "AboutGameSink";
       this.ShowIcon = false;
       this.ShowInTaskbar = false;
-      this.tableLayoutPanel.ResumeLayout(false);
-      this.tableLayoutPanel.PerformLayout();
-      ((System.ComponentModel.ISupportInitialize)(this.logoPictureBox)).EndInit();
+      this.Load += new System.EventHandler(this.AboutGameSink_Load);
+      this._pnlHeader.ResumeLayout(false);
+      ((System.ComponentModel.ISupportInitialize)(this._picIcon)).EndInit();
       this.ResumeLayout(false);
+      this.PerformLayout();
 
     }
 
     #endregion
 
-    private System.Windows.Forms.TableLayoutPanel tableLayoutPanel;
-    private System.Windows.Forms.PictureBox logoPictureBox;
-    private System.Windows.Forms.Label labelProductName;
-    private System.Windows.Forms.Label labelVersion;
-    private System.Windows.Forms.Label labelCopyright;
-    private System.Windows.Forms.Label labelCompanyName;
-    private System.Windows.Forms.TextBox textBoxDescription;
-    private System.Windows.Forms.Button okButton;
+    private System.Windows.Forms.Panel _pnlHeader;
+    private System.Windows.Forms.Label _lblVersion;
+    private System.Windows.Forms.Label _lblTitle;
+    private System.Windows.Forms.PictureBox _picIcon;
+    private System.Windows.Forms.TextBox _txtDescription;
+    private System.Windows.Forms.TextBox _txtCopyright;
+    private System.Windows.Forms.LinkLabel _lnkURL;
+    private System.Windows.Forms.Button _btnOK;
+
   }
 }

@@ -87,7 +87,7 @@ namespace au.Applications.GameSink.Steam {
           if(gameTypes.ContainsKey(dir.Name)) {
             iSinkable game = (iSinkable)Activator.CreateInstance(gameTypes[dir.Name]);
             game.Group = this;
-            if(File.Exists(((iGame)game).ExePath))  // make sure the exe is there, otherwise it probably just didn't uninstall cleanly
+            if(game is CloudGame || File.Exists(((iGame)game).ExePath))  // make sure the exe is there, otherwise it probably just didn't uninstall cleanly
               _games.Add(game);
           } else
             Trace.WriteLine("au.Applications.GameSink.Steam.SteamGameGroup.FindGames() Skipped " + dir + ":  No handler");

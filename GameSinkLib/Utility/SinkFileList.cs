@@ -8,6 +8,7 @@ namespace au.Applications.GameSink {
   /// </summary>
   public class SinkFileList {
     private string _basePath = null;
+    private bool _overrideBasePath = false;
     private List<string> _absFilenames = new List<string>();
     private List<string> _relFilenames = null;
 
@@ -19,7 +20,11 @@ namespace au.Applications.GameSink {
         if(string.IsNullOrEmpty(_basePath))
           Normalize();
         return _basePath; 
-      } 
+      }
+      set {
+        _basePath = value;
+        _overrideBasePath = true;
+      }
     }
 
     /// <summary>
@@ -28,7 +33,10 @@ namespace au.Applications.GameSink {
     public List<string> RelFilenames {
       get {
         if(_relFilenames == null)
-          Normalize();
+          if(_overrideBasePath)
+            Relativize();
+          else
+            Normalize();
         return _relFilenames;
       }
     }
@@ -41,6 +49,29 @@ namespace au.Applications.GameSink {
     }
 
     /// <summary>
+    /// Add all files and directories in the specified directory to the list.
+    /// </summary>
+    /// <param name="absDir">Full path to directory containing files and directories to add</param>
+    public void AddEverything(string absDir) {
+      AddEverything(new DirectoryInfo(absDir));
+    }
+
+    /// <summary>
+    /// Add all files and directories in the specified directory to the list.
+    /// </summary>
+    /// <param name="dir">Directory containing files and directories to add</param>
+    public void AddEverything(DirectoryInfo dir) {
+      if(dir.Exists) {
+        foreach(DirectoryInfo subdir in dir.GetDirectories())
+          AddEverything(subdir);
+        foreach(FileInfo file in dir.GetFiles())
+          _absFilenames.Add(file.FullName);
+      } else {
+        Trace.WriteLine("SinkFileList.AddAllFiles() ERROR unable to add files from " + dir.FullName + " because the directory does not exist.");
+      }
+    }
+
+    /// <summary>
     /// Add all files in a directory and matching a filter to the list.
     /// </summary>
     /// <param name="dir">Directory containing files to add</param>
@@ -49,7 +80,8 @@ namespace au.Applications.GameSink {
       if(dir.Exists){
       foreach(FileInfo file in dir.GetFiles(filter))
         _absFilenames.Add(file.FullName);
-      _basePath = null;
+      if(!_overrideBasePath)
+        _basePath = null;
       _relFilenames = null;
       } else {
         Trace.WriteLine("SinkFileList.AddFiles() ERROR unable to add files from " + dir.FullName + " because the directory does not exist.");
@@ -65,7 +97,8 @@ namespace au.Applications.GameSink {
       if(Directory.Exists(absDir)) {
         foreach(string file in Directory.GetFiles(absDir, filter))
           _absFilenames.Add(file);
-        _basePath = null;
+        if(!_overrideBasePath)
+          _basePath = null;
         _relFilenames = null;
       } else {
         Trace.WriteLine("SinkFileList.AddFiles() ERROR unable to add files from " + absDir + " because the directory does not exist.");
@@ -103,8 +136,14 @@ namespace au.Applications.GameSink {
     public void AddFile(string absFilename) {
       _absFilenames.Add(absFilename);
       // since a new file was added, we may have changed the base path.  clearing these variables makes it regenerate.
-      _basePath = null;
+      if(!_overrideBasePath)
+        _basePath = null;
       _relFilenames = null;
+    }
+
+    private void Relativize() {
+      foreach(string absFile in _absFilenames)
+        _relFilenames.Add(absFile.Substring(_basePath.Length).TrimStart(Path.DirectorySeparatorChar));
     }
 
     /// <summary>
@@ -118,8 +157,7 @@ namespace au.Applications.GameSink {
         else
           _basePath = FindBasePath(_basePath, Path.GetDirectoryName(absFile));
       _relFilenames = new List<string>();
-      foreach(string absFile in _absFilenames)
-        _relFilenames.Add(absFile.Substring(_basePath.Length).TrimStart(Path.DirectorySeparatorChar));
+      Relativize();
     }
 
     /// <summary>

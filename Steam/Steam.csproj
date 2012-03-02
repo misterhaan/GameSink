@@ -34,7 +34,11 @@
     <Reference Include="System" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AmnesiaTheDarkDescent.cs" />
+    <Compile Include="AndYetItMoves.cs" />
+    <Compile Include="AtomZombieSmasher.cs" />
     <Compile Include="CloudGames.cs" />
+    <Compile Include="PenumbraBlackPlagueGoldEdition.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="SteamGameGroup.cs" />
     <Compile Include="Terraria.cs" />

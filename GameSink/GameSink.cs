@@ -34,7 +34,7 @@ namespace au.Applications.GameSink.UI {
         Location = UiSettings.Location;
       WindowState = UiSettings.WindowState;
       if(UiSettings.NameColWidth > -1)
-      _colName.Width = UiSettings.NameColWidth;
+        _colName.Width = UiSettings.NameColWidth;
       if(UiSettings.ActiveColWidth > -1)
         _colActive.Width = UiSettings.ActiveColWidth;
       if(UiSettings.BackupColWidth > -1)
@@ -83,7 +83,7 @@ namespace au.Applications.GameSink.UI {
       }
     }
     private SinkEngine _sinkEngine;
-    
+
     /// <summary>
     /// Update the ListView with the list of games.
     /// </summary>
@@ -164,6 +164,19 @@ namespace au.Applications.GameSink.UI {
     }
 
     /// <summary>
+    /// Back up the currently selected game.
+    /// </summary>
+    private void BackupOne() {
+      if(!Settings.SinkPathExists)
+        EditSettings();
+      else if(_lvGames.SelectedItems.Count > 0) {
+        ListViewItem item = _lvGames.SelectedItems[0];
+        SinkEngine.BackupGame((iGame)item.Tag);
+        UpdateGameStatus(item);
+      }
+    }
+
+    /// <summary>
     /// Restore whichever games are selected.
     /// </summary>
     private void Restore() {
@@ -174,14 +187,34 @@ namespace au.Applications.GameSink.UI {
     }
 
     /// <summary>
+    /// Restore the currently selected game.
+    /// </summary>
+    private void RestoreOne() {
+      if(!Settings.SinkPathExists)
+        EditSettings();
+      else if(_lvGames.SelectedItems.Count > 0) {
+        ListViewItem item = _lvGames.SelectedItems[0];
+        SinkEngine.RestoreGame((iGame)item.Tag);
+        UpdateGameStatus(item);
+      }
+    }
+
+    /// <summary>
     /// Update statuses of all checked games after a backup or restore.
     /// </summary>
     private void UpdateGameStatuses() {
-      foreach(ListViewItem item in _lvGames.CheckedItems) {
-        GameStatus stat = SinkEngine.GetGameStatus((iGame)item.Tag);
-        item.SubItems[_colActive.Index].Text = stat.Active.ToString();
-        item.SubItems[_colBackup.Index].Text = stat.Backup.ToString();
-      }
+      foreach(ListViewItem item in _lvGames.CheckedItems)
+        UpdateGameStatus(item);
+    }
+
+    /// <summary>
+    /// Update the status of the specified game after a backup or restore.
+    /// </summary>
+    /// <param name="item">Game in the ListView to update.</param>
+    private void UpdateGameStatus(ListViewItem item) {
+      GameStatus stat = SinkEngine.GetGameStatus((iGame)item.Tag);
+      item.SubItems[_colActive.Index].Text = stat.Active.ToString();
+      item.SubItems[_colBackup.Index].Text = stat.Backup.ToString();
     }
 
     /// <summary>
@@ -236,6 +269,26 @@ namespace au.Applications.GameSink.UI {
 
     private void _lvGames_ItemChecked(object sender, ItemCheckedEventArgs e) {
       _btnBackup.Enabled = _btnRestore.Enabled = _lvGames.CheckedItems.Count > 0;
+    }
+
+    private void _lvGames_SelectedIndexChanged(object sender, EventArgs e) {
+      if(_lvGames.SelectedItems.Count > 0) {
+        _cmnuGameMark.Enabled = _cmnuGameBackup.Enabled = _cmnuGameRestore.Enabled = !(_lvGames.SelectedItems[0].Tag is CloudGame);
+        _cmnuGameMark.Checked = _lvGames.SelectedItems[0].Checked;
+      }
+    }
+
+    private void _cmnuGameMark_Click(object sender, EventArgs e) {
+      if(_lvGames.SelectedItems.Count > 0)
+        _cmnuGameMark.Checked = _lvGames.SelectedItems[0].Checked = !_lvGames.SelectedItems[0].Checked;
+    }
+
+    private void _cmnuGameBackup_Click(object sender, EventArgs e) {
+      BackupOne();
+    }
+
+    private void _cmnuGameRestore_Click(object sender, EventArgs e) {
+      RestoreOne();
     }
 
     private void _btnBackup_Click(object sender, EventArgs e) {

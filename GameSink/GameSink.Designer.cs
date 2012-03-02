@@ -25,6 +25,7 @@
     private void InitializeComponent() {
       this.components = new System.ComponentModel.Container();
       System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(GameSink));
+      System.Windows.Forms.ToolStripSeparator _cmnuGameLine;
       this._lvGames = new System.Windows.Forms.ListView();
       this._colName = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
       this._colActive = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
@@ -35,6 +36,13 @@
       this._btnExit = new System.Windows.Forms.Button();
       this._btnConfigure = new System.Windows.Forms.Button();
       this._btnAbout = new System.Windows.Forms.Button();
+      this._tip = new System.Windows.Forms.ToolTip(this.components);
+      this._cmnuGame = new System.Windows.Forms.ContextMenuStrip(this.components);
+      this._cmnuGameBackup = new System.Windows.Forms.ToolStripMenuItem();
+      this._cmnuGameRestore = new System.Windows.Forms.ToolStripMenuItem();
+      this._cmnuGameMark = new System.Windows.Forms.ToolStripMenuItem();
+      _cmnuGameLine = new System.Windows.Forms.ToolStripSeparator();
+      this._cmnuGame.SuspendLayout();
       this.SuspendLayout();
       // 
       // _lvGames
@@ -45,6 +53,7 @@
             this._colName,
             this._colActive,
             this._colBackup});
+      this._lvGames.ContextMenuStrip = this._cmnuGame;
       this._lvGames.MultiSelect = false;
       this._lvGames.Name = "_lvGames";
       this._lvGames.SmallImageList = this._ilGameIcons;
@@ -52,6 +61,7 @@
       this._lvGames.View = System.Windows.Forms.View.Details;
       this._lvGames.ItemCheck += new System.Windows.Forms.ItemCheckEventHandler(this._lvGames_ItemCheck);
       this._lvGames.ItemChecked += new System.Windows.Forms.ItemCheckedEventHandler(this._lvGames_ItemChecked);
+      this._lvGames.SelectedIndexChanged += new System.EventHandler(this._lvGames_SelectedIndexChanged);
       // 
       // _colName
       // 
@@ -75,6 +85,7 @@
       // 
       resources.ApplyResources(this._btnBackup, "_btnBackup");
       this._btnBackup.Name = "_btnBackup";
+      this._tip.SetToolTip(this._btnBackup, resources.GetString("_btnBackup.ToolTip"));
       this._btnBackup.UseVisualStyleBackColor = true;
       this._btnBackup.Click += new System.EventHandler(this._btnBackup_Click);
       // 
@@ -82,6 +93,7 @@
       // 
       resources.ApplyResources(this._btnRestore, "_btnRestore");
       this._btnRestore.Name = "_btnRestore";
+      this._tip.SetToolTip(this._btnRestore, resources.GetString("_btnRestore.ToolTip"));
       this._btnRestore.UseVisualStyleBackColor = true;
       this._btnRestore.Click += new System.EventHandler(this._btnRestore_Click);
       // 
@@ -90,6 +102,7 @@
       resources.ApplyResources(this._btnExit, "_btnExit");
       this._btnExit.DialogResult = System.Windows.Forms.DialogResult.Cancel;
       this._btnExit.Name = "_btnExit";
+      this._tip.SetToolTip(this._btnExit, resources.GetString("_btnExit.ToolTip"));
       this._btnExit.UseVisualStyleBackColor = true;
       this._btnExit.Click += new System.EventHandler(this._btnExit_Click);
       // 
@@ -97,6 +110,7 @@
       // 
       resources.ApplyResources(this._btnConfigure, "_btnConfigure");
       this._btnConfigure.Name = "_btnConfigure";
+      this._tip.SetToolTip(this._btnConfigure, resources.GetString("_btnConfigure.ToolTip"));
       this._btnConfigure.UseVisualStyleBackColor = true;
       this._btnConfigure.Click += new System.EventHandler(this._btnConfigure_Click);
       // 
@@ -104,8 +118,42 @@
       // 
       resources.ApplyResources(this._btnAbout, "_btnAbout");
       this._btnAbout.Name = "_btnAbout";
+      this._tip.SetToolTip(this._btnAbout, resources.GetString("_btnAbout.ToolTip"));
       this._btnAbout.UseVisualStyleBackColor = true;
       this._btnAbout.Click += new System.EventHandler(this._btnAbout_Click);
+      // 
+      // _cmnuGame
+      // 
+      this._cmnuGame.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this._cmnuGameMark,
+            _cmnuGameLine,
+            this._cmnuGameBackup,
+            this._cmnuGameRestore});
+      this._cmnuGame.Name = "_cmnuGame";
+      resources.ApplyResources(this._cmnuGame, "_cmnuGame");
+      // 
+      // _cmnuGameBackup
+      // 
+      this._cmnuGameBackup.Name = "_cmnuGameBackup";
+      resources.ApplyResources(this._cmnuGameBackup, "_cmnuGameBackup");
+      this._cmnuGameBackup.Click += new System.EventHandler(this._cmnuGameBackup_Click);
+      // 
+      // _cmnuGameRestore
+      // 
+      this._cmnuGameRestore.Name = "_cmnuGameRestore";
+      resources.ApplyResources(this._cmnuGameRestore, "_cmnuGameRestore");
+      this._cmnuGameRestore.Click += new System.EventHandler(this._cmnuGameRestore_Click);
+      // 
+      // _cmnuGameMark
+      // 
+      this._cmnuGameMark.Name = "_cmnuGameMark";
+      resources.ApplyResources(this._cmnuGameMark, "_cmnuGameMark");
+      this._cmnuGameMark.Click += new System.EventHandler(this._cmnuGameMark_Click);
+      // 
+      // _cmnuGameLine
+      // 
+      _cmnuGameLine.Name = "_cmnuGameLine";
+      resources.ApplyResources(_cmnuGameLine, "_cmnuGameLine");
       // 
       // GameSink
       // 
@@ -124,6 +172,7 @@
       this.Shown += new System.EventHandler(this.GameSink_Shown);
       this.Move += new System.EventHandler(this.GameSink_Move);
       this.Resize += new System.EventHandler(this.GameSink_Resize);
+      this._cmnuGame.ResumeLayout(false);
       this.ResumeLayout(false);
 
     }
@@ -140,5 +189,10 @@
     private System.Windows.Forms.ColumnHeader _colActive;
     private System.Windows.Forms.ColumnHeader _colBackup;
     private System.Windows.Forms.ImageList _ilGameIcons;
+    private System.Windows.Forms.ToolTip _tip;
+    private System.Windows.Forms.ContextMenuStrip _cmnuGame;
+    private System.Windows.Forms.ToolStripMenuItem _cmnuGameMark;
+    private System.Windows.Forms.ToolStripMenuItem _cmnuGameBackup;
+    private System.Windows.Forms.ToolStripMenuItem _cmnuGameRestore;
   }
 }

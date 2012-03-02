@@ -140,7 +140,43 @@
   <data name="_colBackup.Width" type="System.Int32, mscorlib">
     <value>134</value>
   </data>
+  <metadata name="_cmnuGame.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>211, 17</value>
+  </metadata>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="_cmnuGameMark.Size" type="System.Drawing.Size, System.Drawing">
+    <value>152, 22</value>
+  </data>
+  <data name="_cmnuGameMark.Text" xml:space="preserve">
+    <value>Mar&amp;k</value>
+  </data>
+  <metadata name="_cmnuGameLine.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <data name="_cmnuGameLine.Size" type="System.Drawing.Size, System.Drawing">
+    <value>149, 6</value>
+  </data>
+  <data name="_cmnuGameBackup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>152, 22</value>
+  </data>
+  <data name="_cmnuGameBackup.Text" xml:space="preserve">
+    <value>&amp;Backup</value>
+  </data>
+  <data name="_cmnuGameRestore.Size" type="System.Drawing.Size, System.Drawing">
+    <value>152, 22</value>
+  </data>
+  <data name="_cmnuGameRestore.Text" xml:space="preserve">
+    <value>&amp;Restore</value>
+  </data>
+  <data name="_cmnuGame.Size" type="System.Drawing.Size, System.Drawing">
+    <value>153, 98</value>
+  </data>
+  <data name="&gt;&gt;_cmnuGame.Name" xml:space="preserve">
+    <value>_cmnuGame</value>
+  </data>
+  <data name="&gt;&gt;_cmnuGame.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ContextMenuStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
   <data name="_lvGames.Location" type="System.Drawing.Point, System.Drawing">
     <value>12, 12</value>
   </data>
@@ -155,21 +191,21 @@
         AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
         LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
         ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAADS
-        AwAAAk1TRnQBSQFMAwEBAAEYAQABGAEAARABAAEQAQAE/wEhAQAI/wFCAU0BNgcAATYDAAEoAwABQAMA
+        AwAAAk1TRnQBSQFMAwEBAAEgAQABIAEAARABAAEQAQAE/wEhAQAI/wFCAU0BNgcAATYDAAEoAwABQAMA
         ARADAAEBAQABIAYAARD/ABoAAQEDAAEBAwIBAwMCBAMEBAEFAwQBBQMEAQUDBAEFAwQBBQMDAQQDAgED
         AwIBAwMAAQEDAAEBwAADAQECAwQBBgMHAQkDCgENAwsBDwMOARMDDwEUAw8BFAMPARQDDwEUAw8BFAMO
         ARMDCwEPAwoBDQMHAQkDBAEFwAADBgEIAw4BEwMUARsDGAEhAxsBJgMcASgDHQEqAx0BKgMdASoDHQEq
-        Ax0BKgMcASgDGwEmAxcBIAMTARoDDAEQwAADCwEPAx0BKQM7AWUDRgGBA0oBkgNPAaoDUAGyA1ABsgNQ
-        AbIDUAGyA1ABsgNPAaoDSgGSA0YBgAM6AWMDHgErwAADFQEdA00BnwNUAbIDYQGyA2cBsgNrAbIDbwGy
-        A28BsgNvAbIDbwGyA28BsgNrAbIDZwGyA1kBsgNQAbIDTQGdwAADDgETA0wBlgNhAbIDbwGyA28BsgNv
-        AbIDbwGyA28BsgNvAbIDbwGyA28BsgNvAbIDbwGyA2QBsgNNAZ8DGgElwAADCwEPA1ABsgNvAbIDbwGy
-        A28BsgNvAbIDbgGyA28BsgNvAbIDbgGyA28BsgNvAbIDbwGyA28BsgNQAbIDCQEMwAADBwEKA00BngNg
-        AbIDbwGyA28BsgNvAbIDZwGyA28BsgNvAbIDZwGyA28BsgNvAbIDbwGyA2ABsgNNAZ0DBQEHwAADBAEG
-        AyIBMgNQAbIDbwGyA28BsgNvAbIDZwGyA2IBsgNiAbIDZwGyA28BsgNrAbIDUAGyA00BngMcASgDAQEC
-        wAADAgEDAwsBDwNQAbIDawGyA28BsgNvAbIDbwGyA28BsgNvAbIDbwGyA28BsgNvAbIDUAGyAwsBDwMD
-        AQQDAAEBwwABAQMFAQcDQgF0A1kBsgNrAbIDawGyA1wBsgNnAbIDbwGyA28BsgNvAbIDZwGyA00BnQMH
-        AQoDAQECyAADAQECAw0BEQNBAXIDUAGyA1ABsgNJAYoDUgGyA2cBsgNvAbIDZwGyA1IBsgMzAVMDAwEE
-        AwABAc8ABAEEAgEDAwQEBQEHAzMBUwNNAZ0DUAGyA00BnAMzAVIDAwEEAwABAeMABAEEAgQDAQQDAgED
+        Ax0BKgMcASgDGwEmAxcBIAMTARoDDAEQwAADCwEPAx0BKQM7AWUDRgGBA0sBkgNRAaoDUwGyA1MBsgNT
+        AbIDUwGyA1MBsgNRAaoDSwGSA0YBgAM7AWMDHgErwAADFQEdA04BnwNVAbIDXAGyA18BsgNhAbIDYgGy
+        A2IBsgNiAbIDYgGyA2IBsgNhAbIDXwGyA1YBsgNTAbIDTwGdwAADDgETA00BlgNcAbIDYgGyA2IBsgNi
+        AbIDYgGyA2IBsgNiAbIDYgGyA2IBsgNiAbIDYgGyA10BsgNOAZ8DGgElwAADCwEPA1MBsgNiAbIDYgGy
+        A2IBsgNiAbIDYgGyA2IBsgNiAbIDYgGyA2IBsgNiAbIDYgGyA2IBsgNTAbIDCQEMwAADBwEKA08BngNb
+        AbIDYgGyA2IBsgNiAbIDXwGyA2IBsgNiAbIDXwGyA2IBsgNiAbIDYgGyA1sBsgNPAZ0DBQEHwAADBAEG
+        AyIBMgNTAbIDYgGyA2IBsgNiAbIDXwGyA1wBsgNcAbIDXwGyA2IBsgNhAbIDUwGyA08BngMcASgDAQEC
+        wAADAgEDAwsBDwNTAbIDYQGyA2IBsgNiAbIDYgGyA2IBsgNiAbIDYgGyA2IBsgNiAbIDUwGyAwsBDwMD
+        AQQDAAEBwwABAQMFAQcDQgF0A1YBsgNhAbIDYQGyA1kBsgNfAbIDYgGyA2IBsgNiAbIDXwGyA08BnQMH
+        AQoDAQECyAADAQECAw0BEQNBAXIDUwGyA1MBsgNKAYoDVAGyA18BsgNiAbIDXwGyA1QBsgMzAVMDAwEE
+        AwABAc8ABAEEAgEDAwQEBQEHAzMBUwNPAZ0DUwGyA04BnAMzAVIDAwEEAwABAeMABAEEAgQDAQQDAgED
         AwABAf8A0QABQgFNAT4HAAE+AwABKAMAAUADAAEQAwABAQEAAQEFAAGAFwAD/wEAAv8GAAGAUAABAQYA
         AYABAQYAAcABAwYAAfwBDwYAAv8GAAs=
 </value>
@@ -187,7 +223,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;_lvGames.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>6</value>
   </data>
   <data name="_btnBackup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -202,7 +238,13 @@
     <value>3</value>
   </data>
   <data name="_btnBackup.Text" xml:space="preserve">
-    <value>&amp;Backup</value>
+    <value>&amp;Backup Marked</value>
+  </data>
+  <metadata name="_tip.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>140, 17</value>
+  </metadata>
+  <data name="_btnBackup.ToolTip" xml:space="preserve">
+    <value>Backup saves for the checked games</value>
   </data>
   <data name="&gt;&gt;_btnBackup.Name" xml:space="preserve">
     <value>_btnBackup</value>
@@ -214,7 +256,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;_btnBackup.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>5</value>
   </data>
   <data name="_btnRestore.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -229,7 +271,10 @@
     <value>4</value>
   </data>
   <data name="_btnRestore.Text" xml:space="preserve">
-    <value>&amp;Restore</value>
+    <value>&amp;Restore Marked</value>
+  </data>
+  <data name="_btnRestore.ToolTip" xml:space="preserve">
+    <value>Restore the checked games from backup</value>
   </data>
   <data name="&gt;&gt;_btnRestore.Name" xml:space="preserve">
     <value>_btnRestore</value>
@@ -241,7 +286,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;_btnRestore.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>4</value>
   </data>
   <data name="_btnExit.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Right</value>
@@ -258,6 +303,9 @@
   <data name="_btnExit.Text" xml:space="preserve">
     <value>E&amp;xit</value>
   </data>
+  <data name="_btnExit.ToolTip" xml:space="preserve">
+    <value>Exit GameSink</value>
+  </data>
   <data name="&gt;&gt;_btnExit.Name" xml:space="preserve">
     <value>_btnExit</value>
   </data>
@@ -268,7 +316,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;_btnExit.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>3</value>
   </data>
   <data name="_btnConfigure.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Right</value>
@@ -285,6 +333,9 @@
   <data name="_btnConfigure.Text" xml:space="preserve">
     <value>&amp;Configure...</value>
   </data>
+  <data name="_btnConfigure.ToolTip" xml:space="preserve">
+    <value>View or change GameSink settings</value>
+  </data>
   <data name="&gt;&gt;_btnConfigure.Name" xml:space="preserve">
     <value>_btnConfigure</value>
   </data>
@@ -295,7 +346,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;_btnConfigure.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>2</value>
   </data>
   <data name="_btnAbout.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Right</value>
@@ -312,6 +363,9 @@
   <data name="_btnAbout.Text" xml:space="preserve">
     <value>&amp;About...</value>
   </data>
+  <data name="_btnAbout.ToolTip" xml:space="preserve">
+    <value>About GameSink</value>
+  </data>
   <data name="&gt;&gt;_btnAbout.Name" xml:space="preserve">
     <value>_btnAbout</value>
   </data>
@@ -322,7 +376,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;_btnAbout.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>1</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
@@ -365,6 +419,36 @@
   </data>
   <data name="&gt;&gt;_ilGameIcons.Type" xml:space="preserve">
     <value>System.Windows.Forms.ImageList, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_tip.Name" xml:space="preserve">
+    <value>_tip</value>
+  </data>
+  <data name="&gt;&gt;_tip.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolTip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_cmnuGameBackup.Name" xml:space="preserve">
+    <value>_cmnuGameBackup</value>
+  </data>
+  <data name="&gt;&gt;_cmnuGameBackup.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_cmnuGameRestore.Name" xml:space="preserve">
+    <value>_cmnuGameRestore</value>
+  </data>
+  <data name="&gt;&gt;_cmnuGameRestore.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_cmnuGameMark.Name" xml:space="preserve">
+    <value>_cmnuGameMark</value>
+  </data>
+  <data name="&gt;&gt;_cmnuGameMark.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_cmnuGameLine.Name" xml:space="preserve">
+    <value>_cmnuGameLine</value>
+  </data>
+  <data name="&gt;&gt;_cmnuGameLine.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>GameSink</value>

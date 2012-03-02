@@ -11,7 +11,7 @@ using System.Resources;
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("the analog underground")]
 [assembly: AssemblyProduct("GameSink")]
-[assembly: AssemblyCopyright("© the analog underground 2012")]
+[assembly: AssemblyCopyright("© 2012 the analog underground")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 

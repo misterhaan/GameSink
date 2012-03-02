@@ -8,15 +8,11 @@ namespace au.Applications.GameSink.Steam {
   /// </summary>
   [Discoverable("terraria")]
   public class Terraria : iDiscoverableGame {
-    public string Name {
-      get { return "Terraria"; }
-    }
+    public string Name { get { return "Terraria"; } }
 
     public iGameGroup Group { get; set; }
 
-    public bool NeedSink {
-      get { return true; }
-    }
+    public bool NeedSink { get { return true; } }
 
     public SinkFileList SinkFileList {
       get {

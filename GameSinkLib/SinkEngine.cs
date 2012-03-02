@@ -78,10 +78,14 @@ namespace au.Applications.GameSink {
     /// <param name="game">Game to restore</param>
     public void RestoreGame(iGame game) {
       using(Package zip = ZipPackage.Open(GetBackupFilename(game), FileMode.Open, FileAccess.Read, FileShare.Read)) {
-        foreach(PackagePart part in zip.GetParts())
-          using(FileStream stream = File.Open(Path.Combine(game.BasePath, GetRelFilename(part.Uri)), FileMode.Create, FileAccess.Write, FileShare.None)) {
+        foreach(PackagePart part in zip.GetParts()) {
+          FileInfo saveFile = new FileInfo(Path.Combine(game.BasePath, GetRelFilename(part.Uri)));
+          if(!saveFile.Directory.Exists)
+            saveFile.Directory.Create();
+          using(FileStream stream = saveFile.Open(FileMode.Create, FileAccess.Write, FileShare.None)) {
             CopyStream(part.GetStream(), stream);
           }
+        }
       }
     }
 
@@ -92,12 +96,14 @@ namespace au.Applications.GameSink {
     /// <returns>Dates for the game's save files and backup files</returns>
     public GameStatus GetGameStatus(iGame game) {
       DateTime? active = null;
+      DateTime? backup = null;
       foreach(string file in game.SinkFileList.AbsFilenames)
         active = Latest(active, File.GetLastWriteTime(file));
-      string backupName = GetBackupFilename(game);
-      DateTime? backup = null;
-      if(File.Exists(backupName))
-        backup = File.GetLastWriteTime(backupName);
+      if(Settings.SinkPathExists) {
+        string backupName = GetBackupFilename(game);
+        if(File.Exists(backupName))
+          backup = File.GetLastWriteTime(backupName);
+      }
       return new GameStatus(active, backup);
     }
 
