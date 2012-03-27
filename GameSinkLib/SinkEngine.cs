@@ -122,7 +122,7 @@ namespace au.Applications.GameSink {
     /// <param name="relFilename">Relative filename in the form SubDirectory1\SubDirectory2\filename.ext</param>
     /// <returns>PackagePart-compatible URI</returns>
     private Uri MakePartUri(string relFilename) {
-      return new Uri("/" + relFilename.Replace(Path.DirectorySeparatorChar, '/').Replace(" ", "%20"), UriKind.Relative);
+      return new Uri("/" + relFilename.Replace(Path.DirectorySeparatorChar, '/').Replace("%", "%25").Replace(" ", "%20"), UriKind.Relative);
     }
 
     /// <summary>
@@ -131,7 +131,7 @@ namespace au.Applications.GameSink {
     /// <param name="uri">PackagePart URI</param>
     /// <returns>Relative filename</returns>
     private string GetRelFilename(Uri uri) {
-      return uri.ToString().TrimStart('/').Replace('/', Path.DirectorySeparatorChar).Replace("%20", " ");
+      return uri.ToString().TrimStart('/').Replace('/', Path.DirectorySeparatorChar).Replace("%20", " ").Replace("%25", "%");
     }
 
     /// <summary>

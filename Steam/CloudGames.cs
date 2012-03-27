@@ -9,12 +9,25 @@
 
 namespace au.Applications.GameSink.Steam.Cloud {
   #region Verified Cloud Games
+  /// <summary>
+  /// Cogs is an indie casual game from Lazy 8 Studios.  It is a Steamworks
+  /// title that syncs with Steam Cloud.
+  /// </summary>
+  [Discoverable("cogs")]
+  public class Cogs : CloudGame { public override string Name { get { return "Cogs"; } } }
   /// <summary> 
   /// Deus Ex: Human Revolution is an action roleplaying game from Eidos
   /// Montreal.  It is a Steamworks title that syncs with Steam Cloud.
   /// </summary>
   [Discoverable("deus ex - human revolution")]
   public class DeusExHumanRevolution : CloudGame { public override string Name { get { return "Deus Ex: Human Revolution"; } } }
+
+  /// <summary>
+  /// Dungeon Defenders is an indie action / strategy / rpg from Trendy
+  /// Entertainment.  It is a Steamworks title that syncs with Steam Cloud.
+  /// </summary>
+  [Discoverable("dungeon defenders")]
+  public class DungeonDefenders : CloudGame { public override string Name { get { return "Dungeon Defenders"; } } }
 
   /// <summary>
   /// From Dust is a simulation / adventure game from Ubisoft Montpellier.
@@ -69,13 +82,6 @@ namespace au.Applications.GameSink.Steam.Cloud {
   public class AlienSwarm : CloudGame { public override string Name { get { return "Alien Swarm"; } } }
 
   /// <summary>
-  /// Dungeon Defenders is an indie action / strategy / rpg from Trendy
-  /// Entertainment.  It is a Steamworks title that syncs with Steam Cloud.
-  /// </summary>
-  [Discoverable("dungeon defenders")]
-  public class DungeonDefenders : CloudGame { public override string Name { get { return "Dungeon Defenders"; } } }
-
-  /// <summary>
   /// Greed Corp is a strategy game from W!Games.  It is a Steamworks title
   /// that syncs with Steam Cloud.
   /// </summary>
@@ -102,20 +108,6 @@ namespace au.Applications.GameSink.Steam.Cloud {
   /// </summary>
   [Discoverable("sanctum")]
   public class Sanctum : CloudGame { public override string Name { get { return "Sanctum"; } } }
-
-  /// <summary>
-  /// Serious Sam HD: The First Encounter is an action game from Croteam.  It
-  /// is a Steamworks title that syncs with Steam Cloud.
-  /// </summary>
-  [Discoverable("serious sam hd the first encounter")]
-  public class SeriousSamHdFirstEncounter : CloudGame { public override string Name { get { return "Serious Sam HD: The First Encounter"; } } }
-
-  /// <summary>
-  /// Serious Sam HD: The Second Encounter is an action game from Croteam.  It
-  /// is a Steamworks title that syncs with Steam Cloud.
-  /// </summary>
-  [Discoverable("serious sam hd the second encounter")]
-  public class SeriousSamHdSecondEncounter : CloudGame { public override string Name { get { return "Serious Sam HD: The Second Encounter"; } } }
 
   /// <summary>
   /// Trine 2 is an indie action game from Frozenbyte.  The Steam version already

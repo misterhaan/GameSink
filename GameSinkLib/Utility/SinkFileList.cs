@@ -141,8 +141,12 @@ namespace au.Applications.GameSink {
       _relFilenames = null;
     }
 
+    /// <summary>
+    /// Find file paths relative to the base path.
+    /// </summary>
     private void Relativize() {
-      foreach(string absFile in _absFilenames)
+      _relFilenames = new List<string>();
+      foreach (string absFile in _absFilenames)
         _relFilenames.Add(absFile.Substring(_basePath.Length).TrimStart(Path.DirectorySeparatorChar));
     }
 
@@ -156,7 +160,6 @@ namespace au.Applications.GameSink {
           _basePath = Path.GetDirectoryName(absFile);
         else
           _basePath = FindBasePath(_basePath, Path.GetDirectoryName(absFile));
-      _relFilenames = new List<string>();
       Relativize();
     }
 

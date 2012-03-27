@@ -7,48 +7,52 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Steam", "Steam\Steam.csproj
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameSinkLib", "GameSinkLib\GameSinkLib.csproj", "{E48DA201-741D-4584-BD30-802DB93181CD}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "installer", "installer", "{59490754-DC92-47B6-9662-BDD207229FC5}"
+EndProject
+Project("{930C7802-8A8C-48F9-8165-68863BCCD9DD}") = "GameSink_x64", "installer\GameSink_x64.wixproj", "{87803172-C58B-41AB-9C98-9EC2C80EA376}"
+	ProjectSection(ProjectDependencies) = postProject
+		{E48DA201-741D-4584-BD30-802DB93181CD} = {E48DA201-741D-4584-BD30-802DB93181CD}
+		{FE4D691C-4486-450F-A664-7211F4742470} = {FE4D691C-4486-450F-A664-7211F4742470}
+		{444E0EB0-52F5-42B2-B947-B7C3AB6DA970} = {444E0EB0-52F5-42B2-B947-B7C3AB6DA970}
+	EndProjectSection
+EndProject
+Project("{930C7802-8A8C-48F9-8165-68863BCCD9DD}") = "GameSink_x86", "installer\GameSink_x86.wixproj", "{1E2FE4E7-ED9F-47B6-8200-1B44BBC9A264}"
+	ProjectSection(ProjectDependencies) = postProject
+		{E48DA201-741D-4584-BD30-802DB93181CD} = {E48DA201-741D-4584-BD30-802DB93181CD}
+		{FE4D691C-4486-450F-A664-7211F4742470} = {FE4D691C-4486-450F-A664-7211F4742470}
+		{444E0EB0-52F5-42B2-B947-B7C3AB6DA970} = {444E0EB0-52F5-42B2-B947-B7C3AB6DA970}
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
-		Debug|Mixed Platforms = Debug|Mixed Platforms
-		Debug|x86 = Debug|x86
 		Release|Any CPU = Release|Any CPU
-		Release|Mixed Platforms = Release|Mixed Platforms
-		Release|x86 = Release|x86
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{FE4D691C-4486-450F-A664-7211F4742470}.Debug|Any CPU.ActiveCfg = Debug|x86
-		{FE4D691C-4486-450F-A664-7211F4742470}.Debug|Mixed Platforms.ActiveCfg = Debug|x86
-		{FE4D691C-4486-450F-A664-7211F4742470}.Debug|Mixed Platforms.Build.0 = Debug|x86
-		{FE4D691C-4486-450F-A664-7211F4742470}.Debug|x86.ActiveCfg = Debug|x86
-		{FE4D691C-4486-450F-A664-7211F4742470}.Debug|x86.Build.0 = Debug|x86
-		{FE4D691C-4486-450F-A664-7211F4742470}.Release|Any CPU.ActiveCfg = Release|x86
-		{FE4D691C-4486-450F-A664-7211F4742470}.Release|Mixed Platforms.ActiveCfg = Release|x86
-		{FE4D691C-4486-450F-A664-7211F4742470}.Release|Mixed Platforms.Build.0 = Release|x86
-		{FE4D691C-4486-450F-A664-7211F4742470}.Release|x86.ActiveCfg = Release|x86
-		{FE4D691C-4486-450F-A664-7211F4742470}.Release|x86.Build.0 = Release|x86
+		{FE4D691C-4486-450F-A664-7211F4742470}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE4D691C-4486-450F-A664-7211F4742470}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE4D691C-4486-450F-A664-7211F4742470}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE4D691C-4486-450F-A664-7211F4742470}.Release|Any CPU.Build.0 = Release|Any CPU
 		{444E0EB0-52F5-42B2-B947-B7C3AB6DA970}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{444E0EB0-52F5-42B2-B947-B7C3AB6DA970}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{444E0EB0-52F5-42B2-B947-B7C3AB6DA970}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
-		{444E0EB0-52F5-42B2-B947-B7C3AB6DA970}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
-		{444E0EB0-52F5-42B2-B947-B7C3AB6DA970}.Debug|x86.ActiveCfg = Debug|Any CPU
 		{444E0EB0-52F5-42B2-B947-B7C3AB6DA970}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{444E0EB0-52F5-42B2-B947-B7C3AB6DA970}.Release|Any CPU.Build.0 = Release|Any CPU
-		{444E0EB0-52F5-42B2-B947-B7C3AB6DA970}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
-		{444E0EB0-52F5-42B2-B947-B7C3AB6DA970}.Release|Mixed Platforms.Build.0 = Release|Any CPU
-		{444E0EB0-52F5-42B2-B947-B7C3AB6DA970}.Release|x86.ActiveCfg = Release|Any CPU
 		{E48DA201-741D-4584-BD30-802DB93181CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{E48DA201-741D-4584-BD30-802DB93181CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{E48DA201-741D-4584-BD30-802DB93181CD}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
-		{E48DA201-741D-4584-BD30-802DB93181CD}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
-		{E48DA201-741D-4584-BD30-802DB93181CD}.Debug|x86.ActiveCfg = Debug|Any CPU
 		{E48DA201-741D-4584-BD30-802DB93181CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E48DA201-741D-4584-BD30-802DB93181CD}.Release|Any CPU.Build.0 = Release|Any CPU
-		{E48DA201-741D-4584-BD30-802DB93181CD}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
-		{E48DA201-741D-4584-BD30-802DB93181CD}.Release|Mixed Platforms.Build.0 = Release|Any CPU
-		{E48DA201-741D-4584-BD30-802DB93181CD}.Release|x86.ActiveCfg = Release|Any CPU
+		{87803172-C58B-41AB-9C98-9EC2C80EA376}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{87803172-C58B-41AB-9C98-9EC2C80EA376}.Release|Any CPU.ActiveCfg = Release|x64
+		{87803172-C58B-41AB-9C98-9EC2C80EA376}.Release|Any CPU.Build.0 = Release|x64
+		{1E2FE4E7-ED9F-47B6-8200-1B44BBC9A264}.Debug|Any CPU.ActiveCfg = Debug|x86
+		{1E2FE4E7-ED9F-47B6-8200-1B44BBC9A264}.Release|Any CPU.ActiveCfg = Release|x86
+		{1E2FE4E7-ED9F-47B6-8200-1B44BBC9A264}.Release|Any CPU.Build.0 = Release|x86
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{87803172-C58B-41AB-9C98-9EC2C80EA376} = {59490754-DC92-47B6-9662-BDD207229FC5}
+		{1E2FE4E7-ED9F-47B6-8200-1B44BBC9A264} = {59490754-DC92-47B6-9662-BDD207229FC5}
 	EndGlobalSection
 EndGlobal

@@ -128,7 +128,7 @@ namespace au.Applications.GameSink.UI {
           data[_colActive.Index] = stat.Active.ToString();
           data[_colBackup.Index] = stat.Backup.ToString();
           // TODO:  catch error or something
-          _ilGameIcons.Images.Add(Icon.ExtractAssociatedIcon(((iGame)game).ExePath));
+          _ilGameIcons.Images.Add(IconExtractor.ExtractSmall(((iGame)game).ExePath));
         }
       if(!_lvGames.Groups.Contains(group))
         _lvGames.Groups.Add(group);

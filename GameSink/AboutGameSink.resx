@@ -117,69 +117,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="&gt;&gt;_lblVersion.Name" xml:space="preserve">
-    <value>_lblVersion</value>
-  </data>
-  <data name="&gt;&gt;_lblVersion.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;_lblVersion.Parent" xml:space="preserve">
-    <value>_pnlHeader</value>
-  </data>
-  <data name="&gt;&gt;_lblVersion.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;_lblTitle.Name" xml:space="preserve">
-    <value>_lblTitle</value>
-  </data>
-  <data name="&gt;&gt;_lblTitle.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;_lblTitle.Parent" xml:space="preserve">
-    <value>_pnlHeader</value>
-  </data>
-  <data name="&gt;&gt;_lblTitle.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;_picIcon.Name" xml:space="preserve">
-    <value>_picIcon</value>
-  </data>
-  <data name="&gt;&gt;_picIcon.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;_picIcon.Parent" xml:space="preserve">
-    <value>_pnlHeader</value>
-  </data>
-  <data name="&gt;&gt;_picIcon.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="_pnlHeader.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Top</value>
-  </data>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="_pnlHeader.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 0</value>
-  </data>
-  <data name="_pnlHeader.Size" type="System.Drawing.Size, System.Drawing">
-    <value>390, 60</value>
-  </data>
-  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="_pnlHeader.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;_pnlHeader.Name" xml:space="preserve">
-    <value>_pnlHeader</value>
-  </data>
-  <data name="&gt;&gt;_pnlHeader.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;_pnlHeader.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;_pnlHeader.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
   <data name="_lblVersion.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 8.25pt, style=Italic</value>
   </data>
@@ -189,6 +127,7 @@
   <data name="_lblVersion.Size" type="System.Drawing.Size, System.Drawing">
     <value>130, 13</value>
   </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="_lblVersion.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
@@ -210,6 +149,7 @@
   <data name="&gt;&gt;_lblVersion.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="_lblTitle.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
   </data>
@@ -266,6 +206,30 @@
   </data>
   <data name="&gt;&gt;_picIcon.ZOrder" xml:space="preserve">
     <value>2</value>
+  </data>
+  <data name="_pnlHeader.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="_pnlHeader.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="_pnlHeader.Size" type="System.Drawing.Size, System.Drawing">
+    <value>390, 60</value>
+  </data>
+  <data name="_pnlHeader.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;_pnlHeader.Name" xml:space="preserve">
+    <value>_pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;_pnlHeader.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_pnlHeader.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_pnlHeader.ZOrder" xml:space="preserve">
+    <value>4</value>
   </data>
   <data name="_txtDescription.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>

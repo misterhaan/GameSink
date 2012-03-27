@@ -24,12 +24,16 @@
     /// </summary>
     private void InitializeComponent() {
       this.components = new System.ComponentModel.Container();
-      System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(GameSink));
       System.Windows.Forms.ToolStripSeparator _cmnuGameLine;
+      System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(GameSink));
       this._lvGames = new System.Windows.Forms.ListView();
       this._colName = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
       this._colActive = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
       this._colBackup = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+      this._cmnuGame = new System.Windows.Forms.ContextMenuStrip(this.components);
+      this._cmnuGameMark = new System.Windows.Forms.ToolStripMenuItem();
+      this._cmnuGameBackup = new System.Windows.Forms.ToolStripMenuItem();
+      this._cmnuGameRestore = new System.Windows.Forms.ToolStripMenuItem();
       this._ilGameIcons = new System.Windows.Forms.ImageList(this.components);
       this._btnBackup = new System.Windows.Forms.Button();
       this._btnRestore = new System.Windows.Forms.Button();
@@ -37,13 +41,14 @@
       this._btnConfigure = new System.Windows.Forms.Button();
       this._btnAbout = new System.Windows.Forms.Button();
       this._tip = new System.Windows.Forms.ToolTip(this.components);
-      this._cmnuGame = new System.Windows.Forms.ContextMenuStrip(this.components);
-      this._cmnuGameBackup = new System.Windows.Forms.ToolStripMenuItem();
-      this._cmnuGameRestore = new System.Windows.Forms.ToolStripMenuItem();
-      this._cmnuGameMark = new System.Windows.Forms.ToolStripMenuItem();
       _cmnuGameLine = new System.Windows.Forms.ToolStripSeparator();
       this._cmnuGame.SuspendLayout();
       this.SuspendLayout();
+      // 
+      // _cmnuGameLine
+      // 
+      _cmnuGameLine.Name = "_cmnuGameLine";
+      resources.ApplyResources(_cmnuGameLine, "_cmnuGameLine");
       // 
       // _lvGames
       // 
@@ -74,6 +79,34 @@
       // _colBackup
       // 
       resources.ApplyResources(this._colBackup, "_colBackup");
+      // 
+      // _cmnuGame
+      // 
+      this._cmnuGame.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this._cmnuGameMark,
+            _cmnuGameLine,
+            this._cmnuGameBackup,
+            this._cmnuGameRestore});
+      this._cmnuGame.Name = "_cmnuGame";
+      resources.ApplyResources(this._cmnuGame, "_cmnuGame");
+      // 
+      // _cmnuGameMark
+      // 
+      this._cmnuGameMark.Name = "_cmnuGameMark";
+      resources.ApplyResources(this._cmnuGameMark, "_cmnuGameMark");
+      this._cmnuGameMark.Click += new System.EventHandler(this._cmnuGameMark_Click);
+      // 
+      // _cmnuGameBackup
+      // 
+      this._cmnuGameBackup.Name = "_cmnuGameBackup";
+      resources.ApplyResources(this._cmnuGameBackup, "_cmnuGameBackup");
+      this._cmnuGameBackup.Click += new System.EventHandler(this._cmnuGameBackup_Click);
+      // 
+      // _cmnuGameRestore
+      // 
+      this._cmnuGameRestore.Name = "_cmnuGameRestore";
+      resources.ApplyResources(this._cmnuGameRestore, "_cmnuGameRestore");
+      this._cmnuGameRestore.Click += new System.EventHandler(this._cmnuGameRestore_Click);
       // 
       // _ilGameIcons
       // 
@@ -121,39 +154,6 @@
       this._tip.SetToolTip(this._btnAbout, resources.GetString("_btnAbout.ToolTip"));
       this._btnAbout.UseVisualStyleBackColor = true;
       this._btnAbout.Click += new System.EventHandler(this._btnAbout_Click);
-      // 
-      // _cmnuGame
-      // 
-      this._cmnuGame.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this._cmnuGameMark,
-            _cmnuGameLine,
-            this._cmnuGameBackup,
-            this._cmnuGameRestore});
-      this._cmnuGame.Name = "_cmnuGame";
-      resources.ApplyResources(this._cmnuGame, "_cmnuGame");
-      // 
-      // _cmnuGameBackup
-      // 
-      this._cmnuGameBackup.Name = "_cmnuGameBackup";
-      resources.ApplyResources(this._cmnuGameBackup, "_cmnuGameBackup");
-      this._cmnuGameBackup.Click += new System.EventHandler(this._cmnuGameBackup_Click);
-      // 
-      // _cmnuGameRestore
-      // 
-      this._cmnuGameRestore.Name = "_cmnuGameRestore";
-      resources.ApplyResources(this._cmnuGameRestore, "_cmnuGameRestore");
-      this._cmnuGameRestore.Click += new System.EventHandler(this._cmnuGameRestore_Click);
-      // 
-      // _cmnuGameMark
-      // 
-      this._cmnuGameMark.Name = "_cmnuGameMark";
-      resources.ApplyResources(this._cmnuGameMark, "_cmnuGameMark");
-      this._cmnuGameMark.Click += new System.EventHandler(this._cmnuGameMark_Click);
-      // 
-      // _cmnuGameLine
-      // 
-      _cmnuGameLine.Name = "_cmnuGameLine";
-      resources.ApplyResources(_cmnuGameLine, "_cmnuGameLine");
       // 
       // GameSink
       // 
