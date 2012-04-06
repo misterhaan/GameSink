@@ -110,6 +110,13 @@ namespace au.Applications.GameSink.Steam.Cloud {
   public class Sanctum : CloudGame { public override string Name { get { return "Sanctum"; } } }
 
   /// <summary>
+  /// SpaceChem is an indie casual game from Zachtronics Industries.  It is a
+  /// Steamworks title that syncs with Steam Cloud.
+  /// </summary>
+  [Discoverable("spacechem")]
+  public class SpaceChem : CloudGame { public override string Name { get { return "SpaceChem"; } } }
+
+  /// <summary>
   /// Trine 2 is an indie action game from Frozenbyte.  The Steam version already
   /// syncs with Steam Cloud.
   /// </summary>

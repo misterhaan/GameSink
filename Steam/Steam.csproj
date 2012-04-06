@@ -38,6 +38,7 @@
     <Compile Include="AndYetItMoves.cs" />
     <Compile Include="AtomZombieSmasher.cs" />
     <Compile Include="CloudGames.cs" />
+    <Compile Include="Gish.cs" />
     <Compile Include="Magicka.cs" />
     <Compile Include="PenumbraBlackPlagueGoldEdition.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -47,6 +48,7 @@
     <Compile Include="SteelStormBurningRetribution.cs" />
     <Compile Include="Terraria.cs" />
     <Compile Include="TombRaiderAnniversary.cs" />
+    <Compile Include="VVVVVV.cs" />
     <Compile Include="WorldOfGoo.cs" />
   </ItemGroup>
   <ItemGroup>

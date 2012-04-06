@@ -33,6 +33,7 @@
     <DirectoryRef Id="INSTALLDIR">
       <Component Id="gamesinkcomponent" Guid="AC934E33-E5E1-4258-B271-00C0709AD6D0">
         <File Id="GameSink.exe" Name="GameSink.exe" DiskId="1" Source="..\bin\Release\GameSink.exe" />
+        <File Id="GameSinkBackup.exe" Name="GameSinkBackup.exe" DiskId="1" Source="..\bin\Release\GameSinkBackup.exe" />
         <File Id="GameSinkLib.dll" Name="GameSinkLib.dll" DiskId="1" Source="..\bin\Release\GameSinkLib.dll" />
       </Component>
       <Component Id="steamcomponent" Guid="6261338E-7737-4291-B509-8BE133C7F4A9">
@@ -62,7 +63,7 @@
     </DirectoryRef>
 
     <Feature Id="Binaries" Level="1" Title="GameSink" Description="Binary files needed to run GameSink" ConfigurableDirectory="INSTALLDIR">
-      <Feature Id="gamesinkfeat" Title="MythClient" Description="The actual application along with libraries (required to run the application)" Level="1">
+      <Feature Id="gamesinkfeat" Title="GameSink Program" Description="The actual application along with libraries (required to run the application)" Level="1">
         <ComponentRef Id="gamesinkcomponent" />
         <ComponentRef Id="comctlcomponent" />
         <ComponentRef Id="auiocomponent" />
