@@ -18,6 +18,8 @@
       NOT NEWERVERSIONDETECTED OR Installed
     </Condition>
 
+    <Property Id="SCHEDULEDAILYBACKUP">1</Property>
+
     <Media Id="1" Cabinet="GameSink.cab" EmbedCab="yes" DiskPrompt="binary" />
 
     <Directory Id="TARGETDIR" Name="SourceDir">
@@ -62,6 +64,10 @@
       </Component>
     </DirectoryRef>
 
+    <CustomAction Id="DefaultAccount" Property="ACCOUNT" Value="[%USERDOMAIN]\[LogonUser]" />
+    <CustomAction Id="CreateGameSyncTask" Directory="INSTALLDIR" ExeCommand='"[SystemFolder]schtasks.exe" /Create /RU "[ACCOUNT]" /RP "[PASSWORD]" /SC DAILY /MO 1 /ST 04:00:00 /TN "GameSink Automatic Backup" /TR "\"[INSTALLDIR]GameSinkBackup.exe\""' Return="check" />
+    <CustomAction Id="DeleteGameSyncTask" Directory="INSTALLDIR" ExeCommand='"[SystemFolder]schtasks.exe" /Delete /F /TN "GameSink Automatic Backup"' Return="ignore" />
+
     <Feature Id="Binaries" Level="1" Title="GameSink" Description="Binary files needed to run GameSink" ConfigurableDirectory="INSTALLDIR">
       <Feature Id="gamesinkfeat" Title="GameSink Program" Description="The actual application along with libraries (required to run the application)" Level="1">
         <ComponentRef Id="gamesinkcomponent" />
@@ -81,6 +87,11 @@
       </Feature>
     </Feature>
 
+    <InstallExecuteSequence>
+      <Custom Action="CreateGameSyncTask" After="InstallFinalize">SCHEDULEDAILYBACKUP = 1 AND NOT Installed</Custom>
+      <Custom Action="DeleteGameSyncTask" Before="RemoveFiles">Installed AND NOT UPGRADINGPRODUCTCODE</Custom>
+    </InstallExecuteSequence>
+    
     <UI>
       <Property Id="DefaultUIFont">DlgFont8</Property>
 
@@ -90,6 +101,7 @@
         <Show Dialog="ExitDialog" OnExit="success" />
       </AdminUISequence>
       <InstallUISequence>
+        <Custom Action="DefaultAccount" After="AppSearch" />
         <LaunchConditions After="AppSearch" />
         <Show Dialog="ErrorDialog" OnExit="error" />
         <Show Dialog="CancelDlg" OnExit="cancel" />
@@ -130,7 +142,7 @@
         <Control Id="TypicalButton" Type="PushButton" X="50" Y="65" Width="38" Height="38" ToolTip="Typical Installation" Default="yes" Icon="yes" FixedSize="yes" IconSize="32" Text="[TypicalSetupIcon]">
           <Publish Property="InstallMode" Value="Typical">1</Publish>
           <Publish Event="SetInstallLevel" Value="3">1</Publish>
-          <Publish Event="NewDialog" Value="InstallDlg">1</Publish>
+          <Publish Event="NewDialog" Value="TaskDlg">1</Publish>
         </Control>
         <Control Id="TypicalText" Type="Text" X="105" Y="78" Width="230" Height="20">
           <Text>Installs the most common program features.  Recommended for most users.</Text>
@@ -196,7 +208,7 @@
           <Publish Event="NewDialog" Value="SetupTypeDlg">1</Publish>
         </Control>
         <Control Id="Next" Type="PushButton" X="236" Y="243" Width="56" Height="17" Default="yes" Text="[ButtonText_Next]">
-          <Publish Event="NewDialog" Value="InstallDlg">1</Publish>
+          <Publish Event="NewDialog" Value="TaskDlg">1</Publish>
           <Subscribe Event="SelectionNoItems" Attribute="Enabled" />
         </Control>
         <Control Id="Cancel" Type="PushButton" X="304" Y="243" Width="56" Height="17" Cancel="yes" Text="[ButtonText_Cancel]">
@@ -237,6 +249,50 @@
         <Control Id="BottomLine" Type="Line" X="0" Y="234" Width="370" Height="0" />
       </Dialog>
 
+      <Dialog Id="TaskDlg" Width="370" Height="270" Title="[ProductName] [Setup]">
+        <Control Id="BannerBitmap" Type="Bitmap" X="0" Y="0" Width="370" Height="44" TabSkip="no" Text="[BannerBitmap]" />
+        <Control Id="Title" Type="Text" X="15" Y="6" Width="200" Height="15" Transparent="yes" NoPrefix="yes">
+          <Text>[DlgTitleFont]Automatic Daily Backups</Text>
+        </Control>
+        <Control Id="Description" Type="Text" X="25" Y="23" Width="280" Height="15" Transparent="yes" NoPrefix="yes">
+          <Text>Provide your login information so your games can be backed up for you daily</Text>
+        </Control>
+        <Control Id="BannerLine" Type="Line" X="0" Y="44" Width="370" Height="0" />
+        <Control Id="Text" Type="Text" X="25" Y="70" Width="320" Height="20">
+          <Text>GameSink can create a task in the Windows Task Scheduler that can look for new progress in games you choose and update their backups automatically.</Text>
+        </Control>
+        <Control Id="UseTask" Type="CheckBox" X="25" Y="100" Width="275" Height="17" Text="Schedule daily check for new game progress to back up" Property="SCHEDULEDAILYBACKUP" CheckBoxValue="1" />
+        <Control Id="AccountLabel" Type="Text" X="25" Y="120" Width="275" Height="10" Text="&amp;Account name (DOMAIN\user or user@DOMAIN):">
+          <Condition Action="disable">SCHEDULEDAILYBACKUP &lt;&gt; 1</Condition>
+          <Condition Action="enable">SCHEDULEDAILYBACKUP = 1</Condition>
+        </Control>
+        <Control Id="AccountField" Type="Edit" X="25" Y="130" Width="194" Height="15" Property="ACCOUNT">
+          <Condition Action="disable">SCHEDULEDAILYBACKUP &lt;&gt; 1</Condition>
+          <Condition Action="enable">SCHEDULEDAILYBACKUP = 1</Condition>
+        </Control>
+        <Control Id="PasswordLabel" Type="Text" X="25" Y="150" Width="275" Height="10" Text="&amp;Password:">
+          <Condition Action="disable">SCHEDULEDAILYBACKUP &lt;&gt; 1</Condition>
+          <Condition Action="enable">SCHEDULEDAILYBACKUP = 1</Condition>
+        </Control>
+        <Control Id="PasswordField" Type="Edit" X="25" Y="160" Width="194" Height="15" Property="PASSWORD" Password="yes">
+          <Condition Action="disable">SCHEDULEDAILYBACKUP &lt;&gt; 1</Condition>
+          <Condition Action="enable">SCHEDULEDAILYBACKUP = 1</Condition>
+        </Control>
+        <Control Id="BottomLine" Type="Line" X="0" Y="234" Width="370" Height="0" />
+        <Control Id="Next" Type="PushButton" X="236" Y="243" Width="56" Height="17" Default="yes" Text="[ButtonText_Next]">
+          <Condition Action="disable">SCHEDULEDAILYBACKUP = 1 AND (ACCOUNT = "" OR PASSWORD = "")</Condition>
+          <Condition Action="enable">SCHEDULEDAILYBACKUP &lt;&gt; 1 OR ACCOUNT &lt;&gt; "" AND PASSWORD &lt;&gt; ""</Condition>
+          <Publish Event="NewDialog" Value="InstallDlg">1</Publish>
+        </Control>
+        <Control Id="Back" Type="PushButton" X="180" Y="243" Width="56" Height="17" Text="[ButtonText_Back]">
+          <Publish Event="NewDialog" Value="SetupTypeDlg">InstallMode = "Typical"</Publish>
+          <Publish Event="NewDialog" Value="CustomizeDlg">InstallMode = "Custom"</Publish>
+        </Control>
+        <Control Id="Cancel" Type="PushButton" X="304" Y="243" Width="56" Height="17" Cancel="yes" Text="[ButtonText_Cancel]">
+          <Publish Event="EndDialog" Value="Exit">1</Publish>
+        </Control>
+      </Dialog>
+
       <Dialog Id="InstallDlg" Width="370" Height="270" Title="[ProductName] [Setup]">
         <Control Id="BannerBitmap" Type="Bitmap" X="0" Y="0" Width="370" Height="44" TabSkip="no" Text="[BannerBitmap]" />
         <Control Id="Title" Type="Text" X="15" Y="6" Width="200" Height="15" Transparent="yes" NoPrefix="yes">
@@ -254,8 +310,7 @@
           <Publish Event="NewDialog" Value="ProgressDlg">1</Publish>
         </Control>
         <Control Id="Back" Type="PushButton" X="180" Y="243" Width="56" Height="17" Text="[ButtonText_Back]">
-          <Publish Event="NewDialog" Value="SetupTypeDlg">InstallMode = "Typical" OR InstallMode = "Complete"</Publish>
-          <Publish Event="NewDialog" Value="CustomizeDlg">InstallMode = "Custom"</Publish>
+          <Publish Event="NewDialog" Value="TaskDlg">1</Publish>
         </Control>
         <Control Id="Cancel" Type="PushButton" X="304" Y="243" Width="56" Height="17" Cancel="yes" Text="[ButtonText_Cancel]">
           <Publish Event="EndDialog" Value="Exit">1</Publish>

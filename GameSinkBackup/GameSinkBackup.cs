@@ -2,11 +2,20 @@
 using System.Collections.Generic;
 
 namespace au.Applications.GameSink.CLI {
+  /// <summary>
+  /// Command-line utility for automatically backing up games that have been
+  /// played since the last backup.  Intended to be scheduled through task
+  /// scheduler or as a Windows startup shortcut.
+  /// </summary>
   public class GameSinkBackup {
     static int Main(string[] args) {
       return (int)Run();
     }
 
+    /// <summary>
+    /// Find checked games that need to be backed up and back them up.
+    /// </summary>
+    /// <returns></returns>
     private static ExitCode Run() {
       Settings settings = new Settings();
       if(!settings.SinkPathExists) {

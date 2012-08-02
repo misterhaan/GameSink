@@ -94,7 +94,7 @@ namespace au.Applications.GameSink.UI {
         _ilGameIcons.Images.RemoveAt(1);
       ListViewGroup lvg = new ListViewGroup("");
       FillGameList(GameGroup, lvg);
-      _btnBackup.Enabled = _btnRestore.Enabled = _lvGames.CheckedItems.Count > 0;
+      _btnBackupMarked.Enabled = _btnRestoreMarked.Enabled = _lvGames.CheckedItems.Count > 0;
     }
 
     /// <summary>
@@ -268,14 +268,15 @@ namespace au.Applications.GameSink.UI {
     }
 
     private void _lvGames_ItemChecked(object sender, ItemCheckedEventArgs e) {
-      _btnBackup.Enabled = _btnRestore.Enabled = _lvGames.CheckedItems.Count > 0;
+      _btnBackupMarked.Enabled = _btnRestoreMarked.Enabled = _lvGames.CheckedItems.Count > 0;
     }
 
     private void _lvGames_SelectedIndexChanged(object sender, EventArgs e) {
       if(_lvGames.SelectedItems.Count > 0) {
-        _cmnuGameMark.Enabled = _cmnuGameBackup.Enabled = _cmnuGameRestore.Enabled = !(_lvGames.SelectedItems[0].Tag is CloudGame);
+        _cmnuGameMark.Enabled = _cmnuGameBackup.Enabled = _cmnuGameRestore.Enabled = _btnRestore.Enabled = _btnBackup.Enabled = !(_lvGames.SelectedItems[0].Tag is CloudGame);
         _cmnuGameMark.Checked = _lvGames.SelectedItems[0].Checked;
-      }
+      } else
+        _cmnuGameMark.Checked = _cmnuGameMark.Enabled = _cmnuGameBackup.Enabled = _cmnuGameRestore.Enabled = _btnRestore.Enabled = _btnBackup.Enabled = false;
     }
 
     private void _cmnuGameMark_Click(object sender, EventArgs e) {
@@ -292,10 +293,18 @@ namespace au.Applications.GameSink.UI {
     }
 
     private void _btnBackup_Click(object sender, EventArgs e) {
-      Backup();
+      BackupOne();
     }
 
     private void _btnRestore_Click(object sender, EventArgs e) {
+      RestoreOne();
+    }
+
+    private void _btnBackupMarked_Click(object sender, EventArgs e) {
+      Backup();
+    }
+
+    private void _btnRestoreMarked_Click(object sender, EventArgs e) {
       Restore();
     }
 

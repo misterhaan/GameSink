@@ -10,9 +10,7 @@ namespace au.Applications.GameSink.Games {
   /// </summary>
   [NonDiscoverable("Spore", "SporeApp.exe")]
   public class Spore : iNonDiscoverableGame {
-    public string Name {
-      get { return "Spore"; }
-    }
+    public string Name { get { return "Spore"; } }
 
     public iGameGroup Group { get; set; }
 

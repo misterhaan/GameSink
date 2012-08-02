@@ -42,6 +42,7 @@
   <ItemGroup>
     <Compile Include="CloudGame.cs" />
     <Compile Include="Games\iTunes.cs" />
+    <Compile Include="Games\JaggedAlliance2v1_13.cs" />
     <Compile Include="Utility\GameStatus.cs" />
     <Compile Include="Games\Spore.cs" />
     <Compile Include="Interfaces\iDiscoverableGame.cs" />

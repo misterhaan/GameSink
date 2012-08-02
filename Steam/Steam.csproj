@@ -37,9 +37,13 @@
     <Compile Include="AmnesiaTheDarkDescent.cs" />
     <Compile Include="AndYetItMoves.cs" />
     <Compile Include="AtomZombieSmasher.cs" />
+    <Compile Include="BenThereDanThat.cs" />
     <Compile Include="CloudGames.cs" />
+    <Compile Include="Eufloria.cs" />
+    <Compile Include="FrozenSynapse.cs" />
     <Compile Include="Gish.cs" />
     <Compile Include="Magicka.cs" />
+    <Compile Include="NightSky.cs" />
     <Compile Include="PenumbraBlackPlagueGoldEdition.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="SeriousSamHdFirstEncounter.cs" />
@@ -47,7 +51,9 @@
     <Compile Include="SteamGameGroup.cs" />
     <Compile Include="SteelStormBurningRetribution.cs" />
     <Compile Include="Terraria.cs" />
+    <Compile Include="TimeGentlemenPlease.cs" />
     <Compile Include="TombRaiderAnniversary.cs" />
+    <Compile Include="Trauma.cs" />
     <Compile Include="VVVVVV.cs" />
     <Compile Include="WorldOfGoo.cs" />
   </ItemGroup>

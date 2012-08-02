@@ -35,12 +35,15 @@
       this._cmnuGameBackup = new System.Windows.Forms.ToolStripMenuItem();
       this._cmnuGameRestore = new System.Windows.Forms.ToolStripMenuItem();
       this._ilGameIcons = new System.Windows.Forms.ImageList(this.components);
-      this._btnBackup = new System.Windows.Forms.Button();
-      this._btnRestore = new System.Windows.Forms.Button();
+      this._btnBackupMarked = new System.Windows.Forms.Button();
+      this._btnRestoreMarked = new System.Windows.Forms.Button();
       this._btnExit = new System.Windows.Forms.Button();
       this._btnConfigure = new System.Windows.Forms.Button();
       this._btnAbout = new System.Windows.Forms.Button();
       this._tip = new System.Windows.Forms.ToolTip(this.components);
+      this._btnBackup = new System.Windows.Forms.Button();
+      this._btnRestore = new System.Windows.Forms.Button();
+      this._lblMarked = new System.Windows.Forms.Label();
       _cmnuGameLine = new System.Windows.Forms.ToolStripSeparator();
       this._cmnuGame.SuspendLayout();
       this.SuspendLayout();
@@ -114,21 +117,21 @@
       this._ilGameIcons.TransparentColor = System.Drawing.Color.Transparent;
       this._ilGameIcons.Images.SetKeyName(0, "cloud.png");
       // 
-      // _btnBackup
+      // _btnBackupMarked
       // 
-      resources.ApplyResources(this._btnBackup, "_btnBackup");
-      this._btnBackup.Name = "_btnBackup";
-      this._tip.SetToolTip(this._btnBackup, resources.GetString("_btnBackup.ToolTip"));
-      this._btnBackup.UseVisualStyleBackColor = true;
-      this._btnBackup.Click += new System.EventHandler(this._btnBackup_Click);
+      resources.ApplyResources(this._btnBackupMarked, "_btnBackupMarked");
+      this._btnBackupMarked.Name = "_btnBackupMarked";
+      this._tip.SetToolTip(this._btnBackupMarked, resources.GetString("_btnBackupMarked.ToolTip"));
+      this._btnBackupMarked.UseVisualStyleBackColor = true;
+      this._btnBackupMarked.Click += new System.EventHandler(this._btnBackupMarked_Click);
       // 
-      // _btnRestore
+      // _btnRestoreMarked
       // 
-      resources.ApplyResources(this._btnRestore, "_btnRestore");
-      this._btnRestore.Name = "_btnRestore";
-      this._tip.SetToolTip(this._btnRestore, resources.GetString("_btnRestore.ToolTip"));
-      this._btnRestore.UseVisualStyleBackColor = true;
-      this._btnRestore.Click += new System.EventHandler(this._btnRestore_Click);
+      resources.ApplyResources(this._btnRestoreMarked, "_btnRestoreMarked");
+      this._btnRestoreMarked.Name = "_btnRestoreMarked";
+      this._tip.SetToolTip(this._btnRestoreMarked, resources.GetString("_btnRestoreMarked.ToolTip"));
+      this._btnRestoreMarked.UseVisualStyleBackColor = true;
+      this._btnRestoreMarked.Click += new System.EventHandler(this._btnRestoreMarked_Click);
       // 
       // _btnExit
       // 
@@ -155,16 +158,39 @@
       this._btnAbout.UseVisualStyleBackColor = true;
       this._btnAbout.Click += new System.EventHandler(this._btnAbout_Click);
       // 
+      // _btnBackup
+      // 
+      resources.ApplyResources(this._btnBackup, "_btnBackup");
+      this._btnBackup.Name = "_btnBackup";
+      this._btnBackup.UseVisualStyleBackColor = true;
+      this._btnBackup.Click += new System.EventHandler(this._btnBackup_Click);
+      // 
+      // _btnRestore
+      // 
+      resources.ApplyResources(this._btnRestore, "_btnRestore");
+      this._btnRestore.Name = "_btnRestore";
+      this._btnRestore.UseVisualStyleBackColor = true;
+      this._btnRestore.Click += new System.EventHandler(this._btnRestore_Click);
+      // 
+      // _lblMarked
+      // 
+      resources.ApplyResources(this._lblMarked, "_lblMarked");
+      this._lblMarked.AutoEllipsis = true;
+      this._lblMarked.Name = "_lblMarked";
+      // 
       // GameSink
       // 
       resources.ApplyResources(this, "$this");
       this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
       this.CancelButton = this._btnExit;
+      this.Controls.Add(this._lblMarked);
+      this.Controls.Add(this._btnRestore);
+      this.Controls.Add(this._btnBackup);
       this.Controls.Add(this._btnAbout);
       this.Controls.Add(this._btnConfigure);
       this.Controls.Add(this._btnExit);
-      this.Controls.Add(this._btnRestore);
-      this.Controls.Add(this._btnBackup);
+      this.Controls.Add(this._btnRestoreMarked);
+      this.Controls.Add(this._btnBackupMarked);
       this.Controls.Add(this._lvGames);
       this.Name = "GameSink";
       this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.GameSink_FormClosing);
@@ -181,8 +207,8 @@
 
     private System.Windows.Forms.ListView _lvGames;
     private System.Windows.Forms.ColumnHeader _colName;
-    private System.Windows.Forms.Button _btnBackup;
-    private System.Windows.Forms.Button _btnRestore;
+    private System.Windows.Forms.Button _btnBackupMarked;
+    private System.Windows.Forms.Button _btnRestoreMarked;
     private System.Windows.Forms.Button _btnExit;
     private System.Windows.Forms.Button _btnConfigure;
     private System.Windows.Forms.Button _btnAbout;
@@ -194,5 +220,8 @@
     private System.Windows.Forms.ToolStripMenuItem _cmnuGameMark;
     private System.Windows.Forms.ToolStripMenuItem _cmnuGameBackup;
     private System.Windows.Forms.ToolStripMenuItem _cmnuGameRestore;
+    private System.Windows.Forms.Button _btnBackup;
+    private System.Windows.Forms.Button _btnRestore;
+    private System.Windows.Forms.Label _lblMarked;
   }
 }

@@ -150,6 +150,63 @@
   <metadata name="_cmnuGame.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>211, 17</value>
   </metadata>
+  <data name="_cmnuGame.Size" type="System.Drawing.Size, System.Drawing">
+    <value>114, 76</value>
+  </data>
+  <data name="&gt;&gt;_cmnuGame.Name" xml:space="preserve">
+    <value>_cmnuGame</value>
+  </data>
+  <data name="&gt;&gt;_cmnuGame.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ContextMenuStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="_lvGames.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 12</value>
+  </data>
+  <data name="_lvGames.Size" type="System.Drawing.Size, System.Drawing">
+    <value>530, 287</value>
+  </data>
+  <metadata name="_ilGameIcons.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="_ilGameIcons.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAADS
+        AwAAAk1TRnQBSQFMAwEBAAFQAQABUAEAARABAAEQAQAE/wEhAQAI/wFCAU0BNgcAATYDAAEoAwABQAMA
+        ARADAAEBAQABIAYAARD/ABoAAQEDAAEBAwIBAwMCBAMEBAEFAwQBBQMEAQUDBAEFAwQBBQMDAQQDAgED
+        AwIBAwMAAQEDAAEBwAADAQECAwQBBgMHAQkDCgENAwsBDwMOARMDDwEUAw8BFAMPARQDDwEUAw8BFAMO
+        ARMDCwEPAwoBDQMHAQkDBAEFwAADBgEIAw4BEwMUARsDGAEhAxsBJgMcASgDHQEqAx0BKgMdASoDHQEq
+        Ax0BKgMcASgDGwEmAxcBIAMTARoDDAEQwAADCwEPAx0BKQM7AWUDRgGBA0wBkgNTAaoDVQGyA1UBsgNV
+        AbIDVQGyA1UBsgNTAaoDTAGSA0YBgAM7AWMDHgErwAADFQEdA1ABnwNVAbIDVQGyA1UBsgNVAbIDVQGy
+        A1UBsgNVAbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNVAbIDUAGdwAADDgETA00BlgNVAbIDVQGyA1UBsgNV
+        AbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNQAZ8DGgElwAADCwEPA1UBsgNVAbIDVQGy
+        A1UBsgNVAbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNVAbIDCQEMwAADBwEKA1ABngNV
+        AbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNQAZ0DBQEHwAADBAEG
+        AyIBMgNVAbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNVAbIDVQGyA1ABngMcASgDAQEC
+        wAADAgEDAwsBDwNVAbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNVAbIDVQGyAwsBDwMD
+        AQQDAAEBwwABAQMFAQcDQgF0A1UBsgNVAbIDVQGyA1UBsgNVAbIDVQGyA1UBsgNVAbIDVQGyA1ABnQMH
+        AQoDAQECyAADAQECAw0BEQNBAXIDVQGyA1UBsgNKAYoDVQGyA1UBsgNVAbIDVQGyA1UBsgMzAVMDAwEE
+        AwABAc8ABAEEAgEDAwQEBQEHAzMBUwNQAZ0DVQGyA08BnAMzAVIDAwEEAwABAeMABAEEAgQDAQQDAgED
+        AwABAf8A0QABQgFNAT4HAAE+AwABKAMAAUADAAEQAwABAQEAAQEFAAGAFwAD/wEAAv8GAAGAUAABAQYA
+        AYABAQYAAcABAwYAAfwBDwYAAv8GAAs=
+</value>
+  </data>
+  <data name="_lvGames.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;_lvGames.Name" xml:space="preserve">
+    <value>_lvGames</value>
+  </data>
+  <data name="&gt;&gt;_lvGames.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_lvGames.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_lvGames.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
   <data name="_cmnuGameMark.Size" type="System.Drawing.Size, System.Drawing">
     <value>113, 22</value>
   </data>
@@ -168,125 +225,74 @@
   <data name="_cmnuGameRestore.Text" xml:space="preserve">
     <value>&amp;Restore</value>
   </data>
-  <data name="_cmnuGame.Size" type="System.Drawing.Size, System.Drawing">
-    <value>114, 76</value>
-  </data>
-  <data name="&gt;&gt;_cmnuGame.Name" xml:space="preserve">
-    <value>_cmnuGame</value>
-  </data>
-  <data name="&gt;&gt;_cmnuGame.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ContextMenuStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="_lvGames.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 12</value>
-  </data>
-  <data name="_lvGames.Size" type="System.Drawing.Size, System.Drawing">
-    <value>530, 301</value>
-  </data>
-  <metadata name="_ilGameIcons.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>17, 17</value>
-  </metadata>
-  <data name="_ilGameIcons.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
-        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
-        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAADS
-        AwAAAk1TRnQBSQFMAwEBAAEoAQABKAEAARABAAEQAQAE/wEhAQAI/wFCAU0BNgcAATYDAAEoAwABQAMA
-        ARADAAEBAQABIAYAARD/ABoAAQEDAAEBAwIBAwMCBAMEBAEFAwQBBQMEAQUDBAEFAwQBBQMDAQQDAgED
-        AwIBAwMAAQEDAAEBwAADAQECAwQBBgMHAQkDCgENAwsBDwMOARMDDwEUAw8BFAMPARQDDwEUAw8BFAMO
-        ARMDCwEPAwoBDQMHAQkDBAEFwAADBgEIAw4BEwMUARsDGAEhAxsBJgMcASgDHQEqAx0BKgMdASoDHQEq
-        Ax0BKgMcASgDGwEmAxcBIAMTARoDDAEQwAADCwEPAx0BKQM7AWUDRgGBA0wBkgNSAaoDVAGyA1QBsgNU
-        AbIDVAGyA1QBsgNSAaoDTAGSA0YBgAM7AWMDHgErwAADFQEdA1ABnwNVAbIDWQGyA1sBsgNcAbIDXAGy
-        A1wBsgNcAbIDXAGyA1wBsgNcAbIDWwGyA1UBsgNUAbIDUAGdwAADDgETA00BlgNZAbIDXAGyA1wBsgNc
-        AbIDXAGyA1wBsgNcAbIDXAGyA1wBsgNcAbIDXAGyA1oBsgNQAZ8DGgElwAADCwEPA1QBsgNcAbIDXAGy
-        A1wBsgNcAbIDXAGyA1wBsgNcAbIDXAGyA1wBsgNcAbIDXAGyA1wBsgNUAbIDCQEMwAADBwEKA1ABngNZ
-        AbIDXAGyA1wBsgNcAbIDWwGyA1wBsgNcAbIDWwGyA1wBsgNcAbIDXAGyA1kBsgNQAZ0DBQEHwAADBAEG
-        AyIBMgNUAbIDXAGyA1wBsgNcAbIDWwGyA1kBsgNZAbIDWwGyA1wBsgNcAbIDVAGyA1ABngMcASgDAQEC
-        wAADAgEDAwsBDwNUAbIDXAGyA1wBsgNcAbIDXAGyA1wBsgNcAbIDXAGyA1wBsgNcAbIDVAGyAwsBDwMD
-        AQQDAAEBwwABAQMFAQcDQgF0A1UBsgNcAbIDXAGyA1YBsgNbAbIDXAGyA1wBsgNcAbIDWwGyA1ABnQMH
-        AQoDAQECyAADAQECAw0BEQNBAXIDVAGyA1QBsgNKAYoDVQGyA1sBsgNcAbIDWwGyA1UBsgMzAVMDAwEE
-        AwABAc8ABAEEAgEDAwQEBQEHAzMBUwNQAZ0DVAGyA08BnAMzAVIDAwEEAwABAeMABAEEAgQDAQQDAgED
-        AwABAf8A0QABQgFNAT4HAAE+AwABKAMAAUADAAEQAwABAQEAAQEFAAGAFwAD/wEAAv8GAAGAUAABAQYA
-        AYABAQYAAcABAwYAAfwBDwYAAv8GAAs=
-</value>
-  </data>
-  <data name="_lvGames.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;_lvGames.Name" xml:space="preserve">
-    <value>_lvGames</value>
-  </data>
-  <data name="&gt;&gt;_lvGames.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;_lvGames.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;_lvGames.ZOrder" xml:space="preserve">
-    <value>6</value>
-  </data>
-  <data name="_btnBackup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+  <data name="_btnBackupMarked.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
   </data>
-  <data name="_btnBackup.Location" type="System.Drawing.Point, System.Drawing">
-    <value>548, 12</value>
+  <data name="_btnBackupMarked.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
   </data>
-  <data name="_btnBackup.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="_btnBackupMarked.Location" type="System.Drawing.Point, System.Drawing">
+    <value>548, 76</value>
+  </data>
+  <data name="_btnBackupMarked.Size" type="System.Drawing.Size, System.Drawing">
     <value>109, 23</value>
   </data>
-  <data name="_btnBackup.TabIndex" type="System.Int32, mscorlib">
+  <data name="_btnBackupMarked.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
   </data>
-  <data name="_btnBackup.Text" xml:space="preserve">
-    <value>&amp;Backup Marked</value>
+  <data name="_btnBackupMarked.Text" xml:space="preserve">
+    <value>Bac&amp;kup Marked</value>
   </data>
   <metadata name="_tip.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>140, 17</value>
   </metadata>
-  <data name="_btnBackup.ToolTip" xml:space="preserve">
+  <data name="_btnBackupMarked.ToolTip" xml:space="preserve">
     <value>Backup saves for the checked games</value>
   </data>
-  <data name="&gt;&gt;_btnBackup.Name" xml:space="preserve">
-    <value>_btnBackup</value>
+  <data name="&gt;&gt;_btnBackupMarked.Name" xml:space="preserve">
+    <value>_btnBackupMarked</value>
   </data>
-  <data name="&gt;&gt;_btnBackup.Type" xml:space="preserve">
+  <data name="&gt;&gt;_btnBackupMarked.Type" xml:space="preserve">
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;_btnBackup.Parent" xml:space="preserve">
+  <data name="&gt;&gt;_btnBackupMarked.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
-  <data name="&gt;&gt;_btnBackup.ZOrder" xml:space="preserve">
-    <value>5</value>
+  <data name="&gt;&gt;_btnBackupMarked.ZOrder" xml:space="preserve">
+    <value>8</value>
   </data>
-  <data name="_btnRestore.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+  <data name="_btnRestoreMarked.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
   </data>
-  <data name="_btnRestore.Location" type="System.Drawing.Point, System.Drawing">
-    <value>548, 41</value>
+  <data name="_btnRestoreMarked.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
   </data>
-  <data name="_btnRestore.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="_btnRestoreMarked.Location" type="System.Drawing.Point, System.Drawing">
+    <value>548, 105</value>
+  </data>
+  <data name="_btnRestoreMarked.Size" type="System.Drawing.Size, System.Drawing">
     <value>109, 23</value>
   </data>
-  <data name="_btnRestore.TabIndex" type="System.Int32, mscorlib">
+  <data name="_btnRestoreMarked.TabIndex" type="System.Int32, mscorlib">
     <value>4</value>
   </data>
-  <data name="_btnRestore.Text" xml:space="preserve">
-    <value>&amp;Restore Marked</value>
+  <data name="_btnRestoreMarked.Text" xml:space="preserve">
+    <value>Res&amp;tore Marked</value>
   </data>
-  <data name="_btnRestore.ToolTip" xml:space="preserve">
+  <data name="_btnRestoreMarked.ToolTip" xml:space="preserve">
     <value>Restore the checked games from backup</value>
   </data>
-  <data name="&gt;&gt;_btnRestore.Name" xml:space="preserve">
-    <value>_btnRestore</value>
+  <data name="&gt;&gt;_btnRestoreMarked.Name" xml:space="preserve">
+    <value>_btnRestoreMarked</value>
   </data>
-  <data name="&gt;&gt;_btnRestore.Type" xml:space="preserve">
+  <data name="&gt;&gt;_btnRestoreMarked.Type" xml:space="preserve">
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;_btnRestore.Parent" xml:space="preserve">
+  <data name="&gt;&gt;_btnRestoreMarked.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
-  <data name="&gt;&gt;_btnRestore.ZOrder" xml:space="preserve">
-    <value>4</value>
+  <data name="&gt;&gt;_btnRestoreMarked.ZOrder" xml:space="preserve">
+    <value>7</value>
   </data>
   <data name="_btnExit.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Right</value>
@@ -316,7 +322,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;_btnExit.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>6</value>
   </data>
   <data name="_btnConfigure.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Right</value>
@@ -346,7 +352,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;_btnConfigure.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>5</value>
   </data>
   <data name="_btnAbout.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Right</value>
@@ -376,6 +382,96 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;_btnAbout.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="_btnBackup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="_btnBackup.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="_btnBackup.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="_btnBackup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>548, 12</value>
+  </data>
+  <data name="_btnBackup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="_btnBackup.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="_btnBackup.Text" xml:space="preserve">
+    <value>&amp;Backup</value>
+  </data>
+  <data name="&gt;&gt;_btnBackup.Name" xml:space="preserve">
+    <value>_btnBackup</value>
+  </data>
+  <data name="&gt;&gt;_btnBackup.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_btnBackup.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_btnBackup.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="_btnRestore.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="_btnRestore.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="_btnRestore.Location" type="System.Drawing.Point, System.Drawing">
+    <value>548, 41</value>
+  </data>
+  <data name="_btnRestore.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="_btnRestore.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="_btnRestore.Text" xml:space="preserve">
+    <value>&amp;Restore</value>
+  </data>
+  <data name="&gt;&gt;_btnRestore.Name" xml:space="preserve">
+    <value>_btnRestore</value>
+  </data>
+  <data name="&gt;&gt;_btnRestore.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_btnRestore.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_btnRestore.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="_lblMarked.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left, Right</value>
+  </data>
+  <data name="_lblMarked.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 302</value>
+  </data>
+  <data name="_lblMarked.Size" type="System.Drawing.Size, System.Drawing">
+    <value>530, 14</value>
+  </data>
+  <data name="_lblMarked.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="_lblMarked.Text" xml:space="preserve">
+    <value>Games marked with a checkbox will be checked daily and backed up if they are newer than their backups.</value>
+  </data>
+  <data name="&gt;&gt;_lblMarked.Name" xml:space="preserve">
+    <value>_lblMarked</value>
+  </data>
+  <data name="&gt;&gt;_lblMarked.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_lblMarked.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_lblMarked.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
@@ -614,7 +710,7 @@
 </value>
   </data>
   <data name="$this.MinimumSize" type="System.Drawing.Size, System.Drawing">
-    <value>300, 234</value>
+    <value>300, 270</value>
   </data>
   <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
     <value>Manual</value>
